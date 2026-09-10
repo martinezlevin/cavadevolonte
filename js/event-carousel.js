@@ -4,8 +4,8 @@ document.addEventListener('DOMContentLoaded', () => {
             category: 'EVENTO PRIVADO',
             title: 'Noches que inspiran',
             description: 'Una experiencia pensada para compartir, celebrar y disfrutar de cada momento en un ambiente único.',
-            button: 'Reservar ahora',
-            buttonLink: 'reservas.html',
+            button: 'Cotizar evento',
+            buttonLink: 'cotizacion.html',
             modalDescription: 'Una propuesta pensada para celebrar momentos especiales en un ambiente único, combinando gastronomía, atención y una atmósfera cuidadosamente diseñada.',
             modalItems: [
                 'Gastronomía personalizada',
@@ -18,8 +18,8 @@ document.addEventListener('DOMContentLoaded', () => {
             category: 'CELEBRACIONES',
             title: 'Momentos para recordar',
             description: 'Celebrá tus ocasiones especiales con una propuesta gastronómica, música y una atmósfera cuidadosamente diseñada.',
-            button: 'Consultar fecha',
-            buttonLink: 'reservas.html',
+            button: 'Cotizar celebración',
+            buttonLink: 'cotizacion.html',
             modalDescription: 'Creamos el ambiente ideal para cumpleaños, aniversarios y celebraciones especiales, cuidando cada detalle para que solo tengas que disfrutar.',
             modalItems: [
                 'Espacio para celebraciones',
@@ -46,8 +46,8 @@ document.addEventListener('DOMContentLoaded', () => {
             category: 'MÚSICA EN VIVO',
             title: 'Donde la noche cobra vida',
             description: 'Música en vivo, gastronomía y una atmósfera íntima se encuentran para crear una velada inolvidable.',
-            button: 'Conocer eventos',
-            buttonLink: 'reservas.html',
+            button: 'Reservar evento',
+            buttonLink: 'reservas.html?evento=musica-en-vivo#reservationForm',
             modalDescription: 'Una noche para disfrutar de buena gastronomía, música en vivo y la esencia de Cava de Volonté en un ambiente especial.',
             modalItems: [
                 'Música en vivo',
@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
             title: 'Compartir es parte de la experiencia',
             description: 'Un espacio pensado para disfrutar junto a quienes más querés, con sabores, encuentros y momentos únicos.',
             button: 'Reservar fecha',
-            buttonLink: 'reservas.html',
+            buttonLink: 'reservas.html#reservationForm',
             modalDescription: 'Una experiencia creada para compartir. Un encuentro donde la gastronomía y el ambiente se convierten en parte de la celebración.',
             modalItems: [
                 'Experiencia gastronómica',

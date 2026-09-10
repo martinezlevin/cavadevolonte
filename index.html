@@ -382,12 +382,12 @@
 
                         <a href="#nuestra-carta"
                            class="carousel-btn carousel-btn-primary">
-                            VER CARTA
+                            Ver carta
                         </a>
 
-                        <a href="#reservas"
+                        <a href="reservas.html#reservationForm"
                            class="carousel-btn carousel-btn-secondary">
-                            RESERVAR
+                            Reservar
                         </a>
 
                     </div>
@@ -423,12 +423,12 @@
 
                         <a href="#nuestra-carta"
                            class="carousel-btn carousel-btn-primary">
-                            VER CARTA
+                            Ver carta
                         </a>
 
-                        <a href="#reservas"
+                        <a href="reservas.html#reservationForm"
                            class="carousel-btn carousel-btn-secondary">
-                            RESERVAR
+                            Reservar
                         </a>
 
                     </div>
@@ -464,12 +464,12 @@
 
                         <a href="#nuestra-carta"
                            class="carousel-btn carousel-btn-primary">
-                            VER CARTA
+                            Ver carta
                         </a>
 
-                        <a href="#reservas"
+                        <a href="reservas.html#reservationForm"
                            class="carousel-btn carousel-btn-secondary">
-                            RESERVAR
+                            Reservar
                         </a>
 
                     </div>
@@ -2428,9 +2428,9 @@
             <!-- =========================
                  INFORMACIÓN
             ========================== -->
-            <div class="col-lg-5">
+            <div class="col-12">
 
-                <div class="reservation-info h-100">
+                <div class="reservation-info reservation-info--home h-100">
 
                     <div class="reservation-info-content">
 
@@ -2439,7 +2439,7 @@
                         </span>
 
                         <h2 class="reservation-title">
-                            ¿Por qué reservar?
+                             Hacé tu reserva
                         </h2>
 
                         <p class="reservation-description">
@@ -2448,330 +2448,30 @@
                             refinada en Cava de Volonté.
                         </p>
 
-                        <div class="reservation-details">
+                        <p class="reservation-description reservation-description-secondary">
+                            Para una mesa o un evento, elegí la opción que mejor
+                            acompaña tu plan. Los grupos de 20 personas o más
+                            reciben una propuesta personalizada.
+                        </p>
 
-                            <!-- Ubicación -->
-                            <div class="reservation-detail">
-                                <span class="detail-title">
-                                    Ubicación
-                                </span>
-
-                                <span>
-                                    Calle Gral. Bustos &amp; Calle Lavalleja,
-                                    Córdoba
-                                </span>
-                            </div>
+                        <div class="reservation-home-actions">
+                            <a
+                                href="reservas.html#reservationForm"
+                                class="btn reservation-submit w-100 d-flex align-items-center justify-content-center">
+                                Reservar mesa
 
 
-                            <!-- Horario -->
-                            <div class="reservation-detail">
-                                <span class="detail-title">
-                                    Horario
-                                </span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="reservation-submit-icon lucide lucide-calendar-chevrons-right" aria-hidden="true"><path d="m13 21 3-3-3-3"/><path d="M16 2v3"/><path d="m19 21 3-3-3-3"/><path d="M21 11.5V5.05a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2L9 21"/><path d="M3 9h18"/><path d="M8 2v3"/></svg>
+                            </a>
 
-                                <span>
-                                    Lunes a domingo · 8:00 AM - 00:00
-                                </span>
-                            </div>
-
-
-                            <!-- Teléfono -->
-                            <div class="reservation-detail">
-                                <span class="detail-title">
-                                    Teléfono
-                                </span>
-
-                                <span>
-                                    351 891 0280
-                                </span>
-                            </div>
-
-
-                            <!-- Eventos -->
-                            <div class="reservation-detail">
-                                <span class="detail-title">
-                                    Eventos privados
-                                </span>
-
-                                <span>
-                                    Para grupos de 20 personas o más,
-                                    consultanos por una cotización especial.
-                                </span>
-                            </div>
-
+                            <a
+                                href="cotizacion.html"
+                                class="reservation-private-event-link">
+                                Cotizar un evento privado
+                            </a>
                         </div>
 
                     </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- =========================
-                 FORMULARIO
-            ========================== -->
-            <div class="col-lg-7">
-
-                <div class="reservation-form-wrapper">
-
-                    <h2 class="reservation-form-title">
-                        Reservá tu mesa
-                    </h2>
-
-                    <p class="reservation-form-description">
-                        Completá tus datos y te enviaremos la confirmación
-                        de tu reserva.
-                    </p>
-
-
-                    <form id="reservationForm">
-
-                        <div class="row g-3">
-
-                            <!-- =========================
-                                 NOMBRE
-                            ========================== -->
-                            <div class="col-md-6">
-
-                                <label for="nombre" class="form-label">
-                                    Nombre y apellido <span>*</span>
-                                </label>
-
-                                <input
-                                    type="text"
-                                    id="nombre"
-                                    name="nombre"
-                                    class="form-control"
-                                    placeholder="Nombre y apellido"
-                                    required
-                                >
-
-                            </div>
-
-
-                            <!-- =========================
-                                 EMAIL
-                            ========================== -->
-                            <div class="col-md-6">
-
-                                <label for="email" class="form-label">
-                                    Correo electrónico <span>*</span>
-                                </label>
-
-                                <input
-                                    type="email"
-                                    id="email"
-                                    name="email"
-                                    class="form-control"
-                                    placeholder="correo@ejemplo.com"
-                                    required
-                                >
-
-                            </div>
-
-
-                            <!-- =========================
-                                 TELÉFONO
-                            ========================== -->
-                            <div class="col-md-6">
-
-                                <label for="telefono" class="form-label">
-                                    Teléfono <span>*</span>
-                                </label>
-
-                                <input
-                                    type="tel"
-                                    id="telefono"
-                                    name="telefono"
-                                    class="form-control"
-                                    placeholder="+54 9 351 123-4567"
-                                    required
-                                >
-
-                            </div>
-
-
-                            <!-- =========================
-                                 PERSONAS
-                            ========================== -->
-                            <div class="col-md-6">
-
-                                <label for="personas" class="form-label">
-                                    Cantidad de personas <span>*</span>
-                                </label>
-
-                                <select
-                                    id="personas"
-                                    name="personas"
-                                    class="form-select"
-                                    required
-                                >
-
-                                    <option value="" selected disabled>
-                                        Elegí una cantidad
-                                    </option>
-
-                                    <option value="1">1 persona</option>
-                                    <option value="2">2 personas</option>
-                                    <option value="3">3 personas</option>
-                                    <option value="4">4 personas</option>
-                                    <option value="5">5 personas</option>
-                                    <option value="6">6 personas</option>
-                                    <option value="7">7 personas</option>
-                                    <option value="8">8 personas</option>
-                                    <option value="9">9 personas</option>
-                                    <option value="10">10 personas</option>
-                                    <option value="11">11 personas</option>
-                                    <option value="12">12 personas</option>
-                                    <option value="13">13 personas</option>
-                                    <option value="14">14 personas</option>
-                                    <option value="15">15 personas</option>
-                                    <option value="16">16 personas</option>
-                                    <option value="17">17 personas</option>
-                                    <option value="18">18 personas</option>
-                                    <option value="19">19 personas</option>
-
-                                </select>
-
-                            </div>
-
-
-                            <!-- =========================
-                                 FECHA
-                            ========================== -->
-                            <div class="col-md-6">
-
-                                <label for="fecha" class="form-label">
-                                    Fecha <span>*</span>
-                                </label>
-
-                                <input
-                                    type="date"
-                                    id="fecha"
-                                    name="fecha"
-                                    class="form-control"
-                                    required
-                                >
-
-                            </div>
-
-
-                            <!-- =========================
-                                HORARIO
-                            ========================== -->
-                            <div class="col-md-6">
-
-                                <label for="horario" class="form-label">
-                                    Horario <span>*</span>
-                                </label>
-
-                                <select
-                                    id="horario"
-                                    name="horario"
-                                    class="form-select"
-                                    required
-                                >
-
-                                    <option value="" selected disabled>
-                                        Elegí un horario
-                                    </option>
-
-                                    <!-- Mañana -->
-                                    <option value="08:00">08:00</option>
-                                    <option value="08:30">08:30</option>
-                                    <option value="09:00">09:00</option>
-                                    <option value="09:30">09:30</option>
-                                    <option value="10:00">10:00</option>
-                                    <option value="10:30">10:30</option>
-                                    <option value="11:00">11:00</option>
-                                    <option value="11:30">11:30</option>
-
-                                    <!-- Mediodía -->
-                                    <option value="12:00">12:00</option>
-                                    <option value="12:30">12:30</option>
-                                    <option value="13:00">13:00</option>
-                                    <option value="13:30">13:30</option>
-                                    <option value="14:00">14:00</option>
-                                    <option value="14:30">14:30</option>
-                                    <option value="15:00">15:00</option>
-                                    <option value="15:30">15:30</option>
-                                    <option value="16:00">16:00</option>
-                                    <option value="16:30">16:30</option>
-                                    <option value="17:00">17:00</option>
-                                    <option value="17:30">17:30</option>
-                                    <option value="18:00">18:00</option>
-                                    <option value="18:30">18:30</option>
-                                    <option value="19:00">19:00</option>
-                                    <option value="19:30">19:30</option>
-
-                                    <!-- Noche -->
-                                    <option value="20:00">20:00</option>
-                                    <option value="20:30">20:30</option>
-                                    <option value="21:00">21:00</option>
-                                    <option value="21:30">21:30</option>
-                                    <option value="22:00">22:00</option>
-                                    <option value="22:30">22:30</option>
-                                    <option value="23:00">23:00</option>
-                                    <option value="23:30">23:30</option>
-
-                                </select>
-
-                            </div>
-
-
-                            <!-- =========================
-                                 COMENTARIOS
-                            ========================== -->
-                            <div class="col-12">
-
-                                <label for="comentarios" class="form-label">
-                                    Comentarios adicionales
-                                </label>
-
-                                <textarea
-                                    id="comentarios"
-                                    name="comentarios"
-                                    class="form-control"
-                                    rows="4"
-                                    placeholder="Alergias, ocasión especial, pedidos especiales, etc."
-                                ></textarea>
-
-                            </div>
-
-
-                            <!-- =========================
-                                 AVISO EVENTOS
-                            ========================== -->
-                            <div class="col-12">
-
-                                <p class="reservation-note">
-                                    Las reservas son para grupos de hasta
-                                    19 personas. Para grupos de 20 personas
-                                    o más, consultanos por una cotización
-                                    de evento privado.
-                                </p>
-
-                            </div>
-
-
-                            <!-- =========================
-                                 BOTÓN
-                            ========================== -->
-                            <div class="col-12">
-
-                                <button
-                                    type="submit"
-                                    class="btn reservation-submit w-100"
-                                >
-                                    Confirmar reserva
-                                </button>
-
-                            </div>
-
-                        </div>
-
-                    </form>
 
                 </div>
 
@@ -2781,7 +2481,7 @@
 
     </div>
 
-</div>
+  </div>
 
 </section>
 <!-- =========================================
@@ -2930,7 +2630,7 @@
 
 
             <a
-                href="https://www.google.com/maps/place/Cava+De+Volonte/@-31.4018105,-64.1867658,17z/data=!4m15!1m8!3m7!1s0x9432bd52939b4743:0x34a3f41d161549c5!2sCava+De+Volonte!8m2!3d-31.4018105!4d-64.1867658!10e1!16s%2Fg%2F11f105j7zt!3m5!1s0x9432bd52939b4743:0x34a3f41d161549c5!8m2!3d-31.4018105!4d-64.1867658!16s%2Fg%2F11f105j7zt?entry=ttu"
+                href="https://search.google.com/local/writereview?placeid=ChIJR0ubUq29MpURxUkWFfSjKjQ"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="review-submit"
@@ -3110,8 +2810,8 @@
 
             <div class="hero-actions">
 
-                <a href="reservas.html" class="btn-main" id="heroButton">
-                    Reservar ahora
+                <a href="cotizacion.html" class="btn-main" id="heroButton">
+                    Cotizar evento
                 </a>
 
                 <a href="#"
@@ -3441,7 +3141,7 @@
 
             <div class="modal-footer">
 
-                <a href="reservas.html"
+                <a href="reservas.html#reservationForm"
                    class="modal-primary-btn"
                    id="modalPrimaryButton">
 

@@ -10837,6 +10837,8 @@ h6,
 
 .reservation-section {
     position: relative;
+
+    isolation: isolate;
 }
 
 
@@ -10847,10 +10849,11 @@ h6,
 .reservation-wrapper {
     overflow: hidden;
 
-    border: 1px solid rgba(248, 245, 240, 0.35);
+    border: 1px solid rgba(106, 27, 43, 0.12);
     border-radius: 30px;
 
     background-color: #F8F5F0;
+    box-shadow: 0 22px 55px rgba(59, 44, 38, 0.14);
 }
 
 
@@ -10860,6 +10863,7 @@ h6,
 
 .reservation-info {
     height: 100%;
+    position: relative;
 
     background:
         linear-gradient(
@@ -10873,8 +10877,44 @@ h6,
     background-size: cover;
 }
 
+.reservation-info--home {
+    overflow: hidden;
+    background: #3B2C26;
+    isolation: isolate;
+}
+
+.reservation-info--home::before,
+.reservation-info--home::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+}
+
+.reservation-info--home::before {
+    z-index: 0;
+    background: url("../img/bg4.webp") center / cover no-repeat;
+    transition: transform 0.7s ease;
+}
+
+.reservation-info--home::after {
+    z-index: 1;
+    background: linear-gradient(90deg, rgba(38, 25, 21, 0.9) 0%, rgba(59, 44, 38, 0.8) 48%, rgba(38, 25, 21, 0.7) 100%);
+}
+
+.reservation-wrapper:hover .reservation-info--home::before {
+    transform: scale(1.05);
+}
+
 .reservation-info-content {
-    padding: 60px 50px;
+    display: flex;
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    min-height: 500px;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 650px;
+    padding: 70px 64px;
 }
 
 
@@ -10904,12 +10944,13 @@ h6,
 ========================================= */
 
 .reservation-title {
-    margin-bottom: 25px;
+    max-width: 360px;
+    margin-bottom: 22px;
 
     color: #F8F5F0;
 
     font-family: "Cormorant Garamond", serif;
-    font-size: 48px;
+    font-size: clamp(44px, 4vw, 58px);
     font-weight: 600;
     line-height: 115%;
 }
@@ -10921,7 +10962,8 @@ h6,
 ========================================= */
 
 .reservation-description {
-    margin-bottom: 35px;
+    max-width: 390px;
+    margin-bottom: 16px;
 
     color: rgba(248, 245, 240, 0.8);
 
@@ -11010,6 +11052,77 @@ h6,
     font-size: 16px;
     font-weight: 400;
     line-height: 150%;
+}
+
+.reservation-description-secondary {
+    margin-bottom: 34px;
+    color: rgba(248, 245, 240, 0.68);
+    font-size: 14px;
+}
+
+/* Accesos del inicio al único formulario de reservas. */
+.reservation-home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.reservation-home-actions .reservation-submit {
+    margin-top: 0;
+    border-color: #C9A66B;
+    background-color: #C9A66B;
+    color: #3B2C26;
+    flex: 1 1 210px;
+    min-height: 62px;
+    padding: 12px 24px;
+    text-decoration: none;
+    width: auto !important;
+}
+
+.reservation-home-actions .reservation-submit:hover,
+.reservation-home-actions .reservation-submit:focus-visible {
+    border-color: #F8F5F0;
+    background-color: #F8F5F0;
+    color: #3B2C26;
+    text-decoration: none;
+}
+
+.reservation-submit-icon {
+    flex: 0 0 auto;
+    margin-left: 8px;
+    stroke: currentColor;
+}
+
+.reservation-private-event-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 62px;
+    padding: 12px 24px;
+    border: 1px solid rgba(201, 166, 107, 0.8);
+    border-radius: 15px;
+    color: rgba(248, 245, 240, 0.88);
+    flex: 1 1 250px;
+    font-family: "Raleway", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.reservation-private-event-link:hover,
+.reservation-private-event-link:focus {
+    border-color: #C9A66B;
+    background-color: rgba(201, 166, 107, 0.14);
+    color: #E2C48C;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+#reservationForm {
+    scroll-margin-top: 90px;
 }
 
 
@@ -11226,6 +11339,10 @@ h6,
         padding: 45px 30px;
     }
 
+    .reservation-info-content {
+        min-height: 440px;
+    }
+
     .reservation-title {
         font-size: 42px;
     }
@@ -11242,6 +11359,14 @@ h6,
     .reservation-info-content,
     .reservation-form-wrapper {
         padding: 35px 20px;
+    }
+
+    .reservation-info-content {
+        min-height: 400px;
+    }
+
+    .reservation-home-actions {
+        display: grid;
     }
 
     .reservation-title {
