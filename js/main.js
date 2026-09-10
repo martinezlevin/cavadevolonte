@@ -164,79 +164,35 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
-
 // =========================================================
 // FILTRO DE CARTA
 // =========================================================
 
 document.addEventListener("DOMContentLoaded", function () {
+  const buttons = document.querySelectorAll(".menu-filter");
+  const products = document.querySelectorAll(".menu-product");
 
-    const buttons =
-        document.querySelectorAll(".menu-filter");
+  if (!buttons.length || !products.length) return;
 
-    const products =
-        document.querySelectorAll(".menu-product");
-
-
-    // Si no existen filtros o productos,
-    // no hacemos nada.
-
-    if (!buttons.length || !products.length) {
-        return;
-    }
-
-
-    buttons.forEach(button => {
-
-        button.addEventListener("click", function () {
-
-            const filter =
-                this.dataset.filter;
-
-
-            // =================================================
-            // BOTÓN ACTIVO
-            // =================================================
-
-            buttons.forEach(btn => {
-
-                btn.classList.remove("active");
-
-            });
-
-            this.classList.add("active");
-
-
-            // =================================================
-            // FILTRAR PRODUCTOS
-            // =================================================
-
-            products.forEach(product => {
-
-                if (
-                    filter === "todos" ||
-                    product.dataset.category === filter
-                ) {
-
-                    // Mostrar
-                    product.style.display = "";
-
-                } else {
-
-                    // Ocultar
-                    product.style.display = "none";
-
-                }
-
-            });
-
-        });
-
+  function applyFilter(filter) {
+    products.forEach(product => {
+      product.style.display =
+        product.dataset.category === filter ? "" : "none";
     });
+  }
 
+  buttons.forEach(button => {
+    button.addEventListener("click", function () {
+      buttons.forEach(btn => btn.classList.remove("active"));
+      this.classList.add("active");
+
+      applyFilter(this.dataset.filter);
+    });
+  });
+
+  // Mostrar Entradas al cargar
+  applyFilter("entradas");
 });
-
-
 
 
 document.addEventListener('DOMContentLoaded', function () {
