@@ -264,6 +264,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const hamburger = document.getElementById("hamburger-toggle");
     const offcanvasElement = document.getElementById("navbarCava");
+    const navBar = document.querySelector(".nav-bar");
 
     if (!hamburger || !offcanvasElement) return;
 
@@ -295,6 +296,16 @@ document.addEventListener("DOMContentLoaded", function () {
     ===================================================== */
 
     offcanvasElement.addEventListener(
+        "show.bs.offcanvas",
+        function () {
+
+            navBar?.classList.add("menu-open");
+
+        }
+    );
+
+
+    offcanvasElement.addEventListener(
         "shown.bs.offcanvas",
         function () {
 
@@ -313,6 +324,7 @@ document.addEventListener("DOMContentLoaded", function () {
         function () {
 
             hamburger.checked = false;
+            navBar?.classList.remove("menu-open");
 
         }
     );

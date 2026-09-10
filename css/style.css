@@ -11753,11 +11753,23 @@ html {
 
     width: 100%;
 
-    background: transparent !important;
+    /* Capa suave para separar el nav del contenido sin taparlo por completo. */
+    background: rgba(20, 10, 8, 0.48) !important;
+    -webkit-backdrop-filter: blur(10px) saturate(125%);
+    backdrop-filter: blur(10px) saturate(125%);
+    border-bottom: 1px solid rgba(201, 166, 107, 0.16);
 
     z-index: 2000 !important;
 
     pointer-events: none;
+}
+
+/* Al abrir el panel, este aporta el fondo granate: el nav queda limpio. */
+.nav-bar.menu-open {
+    background: transparent !important;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    border-bottom-color: transparent;
 }
 
 
@@ -11775,9 +11787,9 @@ html {
     justify-content: space-between;
 
     width: 100%;
-    min-height: 80px;
+    min-height: 64px;
 
-    padding: 0.5rem 1rem;
+    padding: 0.25rem 1rem !important;
 
     background: transparent !important;
 
@@ -11793,7 +11805,7 @@ html {
 .navbar .container-fluid {
     position: relative;
 
-    min-height: 80px;
+    min-height: 64px;
 
     display: flex;
     flex-wrap: wrap;
@@ -11857,8 +11869,11 @@ html {
 .hamburger {
     position: fixed !important;
 
-    top: 1rem;
+    /* Al ser fixed, se centra respecto de la altura de la barra (64 px). */
+    top: 32px;
     right: 1rem;
+
+    transform: translateY(-50%);
 
     width: 46px;
     height: 46px;
@@ -12174,16 +12189,16 @@ html {
 @media (max-width: 576px) {
 
     .navbar {
-        min-height: 70px;
+        min-height: 64px;
 
-        padding-top: 1rem !important;
-        padding-bottom: 1rem !important;
+        padding-top: 0.5rem !important;
+        padding-bottom: 0.5rem !important;
     }
 
 
     .navbar .container,
     .navbar .container-fluid {
-        min-height: 70px;
+        min-height: 64px;
     }
 
 
@@ -12205,7 +12220,7 @@ html {
     ----------------------------------------------------- */
 
     .hamburger {
-        top: 0.75rem;
+        top: 32px;
         right: 0.75rem;
 
         width: 46px;
