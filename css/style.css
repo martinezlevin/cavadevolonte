@@ -13416,3 +13416,35 @@ html {
     }
 
 }
+
+
+
+
+
+
+/* Evita que el contenido interno amplíe el ancho de la página */
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+/* Navbar: nunca debe superar el ancho visible */
+.nav-bar {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Recorta el contenido interno de Owl Carousel */
+.owl-carousel .owl-stage-outer {
+    overflow: hidden;
+}
+
+/* Corrige el margen negativo de la fila de estadísticas en móvil */
+@media (max-width: 768px) {
+    .row.justify-content-center {
+        margin-right: 0;
+        margin-left: 0;
+    }
+}
