@@ -9741,13 +9741,16 @@ h6,
     line-height: 1.5;
 }
 
-
 /* =========================================
    FILTROS
 ========================================= */
 
 .menu-showcase .menu-filters {
     margin-top: 45px;
+}
+
+.menu-scroll-dots {
+    display: none;
 }
 
 
@@ -9782,8 +9785,39 @@ h6,
     .menu-showcase .menu-filters {
         margin-top: 35px;
     }
-}
 
+    .menu-scroll-dots {
+        display: flex;
+
+        justify-content: center;
+
+        gap: 6px;
+
+        margin-top: -18px;
+        margin-bottom: 28px;
+    }
+
+    .menu-scroll-dots span {
+        width: 5px;
+        height: 5px;
+
+        border-radius: 50%;
+
+        background: rgba(201, 166, 107, 0.35);
+
+        transition: all 0.3s ease;
+    }
+
+    .menu-scroll-dots span.active {
+        width: 16px;
+
+        border-radius: 8px;
+
+        background: #C9A66B;
+
+        box-shadow: 0 0 8px rgba(201, 166, 107, 0.35);
+    }
+}
 
 
 /* =========================
@@ -10640,45 +10674,99 @@ h6,
         text-align: center;
     }
 
-    /* =========================
-       FILTROS — SCROLL HORIZONTAL EN CELULAR
-    ========================= */
+/* =========================
+   FILTROS — SCROLL HORIZONTAL EN CELULAR
+========================= */
 
-    .menu-filters {
-        justify-content: flex-start;
-        flex-wrap: nowrap;
+.menu-filters {
+    display: block !important;
 
-        gap: 4px;
+    width: 100%;
 
-        width: 100%;
+    margin-bottom: 30px;
 
-        margin-bottom: 30px;
+    overflow-x: auto !important;
+    overflow-y: hidden;
 
-        padding: 0 16px 8px;
+    scrollbar-width: none;
 
-        overflow-x: auto;
-        overflow-y: hidden;
-
-        scrollbar-width: none;
-
-        -webkit-overflow-scrolling: touch;
-    }
-
-    .menu-filters::-webkit-scrollbar {
-        display: none;
-    }
-
-    .menu-filter {
-        flex: 0 0 auto;
-
-        padding: 8px 11px;
-
-        font-size: 14px;
-
-        white-space: nowrap;
-    }
+    -webkit-overflow-scrolling: touch;
 }
 
+.menu-filters::-webkit-scrollbar {
+    display: none;
+}
+
+.menu-filters > div {
+    display: flex !important;
+
+    justify-content: flex-start !important;
+    flex-wrap: nowrap !important;
+
+    gap: 4px !important;
+
+    width: max-content;
+    min-width: 100%;
+
+    padding: 0 16px 8px;
+}
+
+.menu-filter {
+    flex: 0 0 auto !important;
+
+    padding: 8px 11px;
+
+    font-size: 14px;
+
+    white-space: nowrap !important;
+}
+
+
+.menu-filters-wrap {
+    position: relative;
+}
+
+.menu-scroll-hint {
+    position: absolute;
+
+    top: 0;
+    right: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 100%;
+
+    color: #C9A66B;
+
+    font-size: 18px;
+
+    pointer-events: none;
+
+    background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0),
+        #000 55%
+    );
+
+    animation: menuScrollHint 1.6s ease-in-out infinite;
+}
+
+@keyframes menuScrollHint {
+    0%, 100% {
+        transform: translateX(0);
+        opacity: 0.65;
+    }
+
+    50% {
+        transform: translateX(4px);
+        opacity: 1;
+    }
+}
+}
 
 /* =========================================================
    MOBILE PEQUEÑO

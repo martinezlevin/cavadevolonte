@@ -318,3 +318,40 @@ document.addEventListener("DOMContentLoaded", function () {
     );
 
 });
+
+// =========================================================
+// INDICADOR DE SCROLL EN FILTROS
+// =========================================================
+
+document.addEventListener("DOMContentLoaded", function () {
+    const filterBar = document.querySelector(".menu-filters");
+    const scrollDots = document.querySelectorAll(
+        ".menu-scroll-dots span"
+    );
+
+    if (!filterBar || !scrollDots.length) return;
+
+    function updateScrollDots() {
+        const maxScroll =
+            filterBar.scrollWidth - filterBar.clientWidth;
+
+        if (maxScroll <= 0) return;
+
+        const progress = filterBar.scrollLeft / maxScroll;
+
+        const activeIndex = Math.round(
+            progress * (scrollDots.length - 1)
+        );
+
+        scrollDots.forEach((dot, index) => {
+            dot.classList.toggle(
+                "active",
+                index === activeIndex
+            );
+        });
+    }
+
+    filterBar.addEventListener("scroll", updateScrollDots);
+
+    updateScrollDots();
+});
