@@ -1,0 +1,1877 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <title>Reservas | Cava de Volonté</title>
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <!-- SEO -->
+
+    <meta
+        name="keywords"
+        content="Cava de Volonté, reservas, restaurante, Córdoba, gastronomía"
+    >
+
+    <meta
+        name="description"
+        content="Reservá tu mesa en Cava de Volonté y disfrutá una experiencia gastronómica única."
+    >
+
+    <!-- Favicon -->
+
+    <link
+        href="img/favicon.ico"
+        rel="icon"
+    >
+
+
+    <!-- =========================================================
+         GOOGLE FONTS
+    ========================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Raleway:wght@400;500;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         BOOTSTRAP
+    ========================================================== -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous"
+    >
+
+
+    <!-- Bootstrap Icons -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+
+    <!-- =========================================================
+         CUSTOM CSS
+    ========================================================== -->
+
+    <link
+        href="css/style.css"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         RESERVAS CSS
+    ========================================================== -->
+
+    <style>
+
+        /* =====================================================
+           RESERVAS PAGE
+        ===================================================== */
+
+        .reservation-page {
+            background: #0c0c0f;
+            color: #ffffff;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .reservation-hero {
+            position: relative;
+
+            min-height: 430px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    rgba(12, 12, 15, .45),
+                    rgba(12, 12, 15, .82)
+                ),
+                url("https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=1800&q=85")
+                center center / cover no-repeat;
+
+            text-align: center;
+        }
+
+
+        .reservation-hero::after {
+            content: "";
+
+            position: absolute;
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    to bottom,
+                    rgba(12, 12, 15, .15),
+                    #0c0c0f
+                );
+
+            pointer-events: none;
+        }
+
+
+        .reservation-hero-content {
+            position: relative;
+            z-index: 2;
+
+            width: min(850px, 90%);
+
+            padding: 100px 20px 80px;
+        }
+
+
+        .reservation-hero-subtitle {
+            display: block;
+
+            margin-bottom: 15px;
+
+            color: #C9A66B;
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 12px;
+            font-weight: 600;
+
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+
+        .reservation-hero-title {
+            margin: 0 0 20px;
+
+            color: #ffffff;
+
+            font-family: "Cormorant Garamond", serif;
+
+            font-size: clamp(52px, 7vw, 86px);
+            font-weight: 500;
+
+            line-height: .95;
+        }
+
+
+        .reservation-hero-description {
+            max-width: 620px;
+
+            margin: 0 auto;
+
+            color: rgba(255, 255, 255, .78);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 16px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           RESERVATION SECTION
+        ===================================================== */
+
+        .reservation-main {
+            position: relative;
+
+            margin-top: -40px;
+
+            padding: 0 20px 100px;
+
+            z-index: 5;
+        }
+
+
+        .reservation-card {
+            max-width: 1250px;
+
+            margin: 0 auto;
+
+            overflow: hidden;
+
+            border: 1px solid rgba(201, 166, 107, .20);
+
+            border-radius: 22px;
+
+            background: #111114;
+
+            box-shadow:
+                0 30px 80px rgba(0, 0, 0, .35);
+        }
+
+
+        /* =====================================================
+           LEFT INFORMATION
+        ===================================================== */
+
+        .reservation-info {
+            height: 100%;
+
+            padding: 55px 50px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(106, 27, 43, .96),
+                    rgba(59, 44, 38, .96)
+                );
+        }
+
+
+        .reservation-info-subtitle {
+            display: block;
+
+            margin-bottom: 12px;
+
+            color: #C9A66B;
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 11px;
+            font-weight: 700;
+
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+
+        .reservation-info-title {
+            margin: 0 0 20px;
+
+            color: #ffffff;
+
+            font-family: "Cormorant Garamond", serif;
+
+            font-size: clamp(38px, 4vw, 55px);
+            font-weight: 500;
+
+            line-height: 1;
+        }
+
+
+        .reservation-info-text {
+            margin-bottom: 40px;
+
+            color: rgba(255, 255, 255, .78);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 15px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           DETAILS
+        ===================================================== */
+
+        .reservation-detail {
+            display: flex;
+
+            gap: 16px;
+
+            margin-bottom: 24px;
+
+            padding-bottom: 24px;
+
+            border-bottom:
+                1px solid rgba(255, 255, 255, .12);
+        }
+
+
+        .reservation-detail:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+
+            border-bottom: 0;
+        }
+
+
+        .reservation-detail-icon {
+            width: 42px;
+            height: 42px;
+
+            flex-shrink: 0;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border: 1px solid rgba(201, 166, 107, .45);
+
+            border-radius: 50%;
+
+            color: #C9A66B;
+
+            font-size: 17px;
+        }
+
+
+        .reservation-detail-content {
+            display: flex;
+            flex-direction: column;
+
+            gap: 4px;
+        }
+
+
+        .reservation-detail-title {
+            color: #C9A66B;
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 11px;
+            font-weight: 700;
+
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+
+        .reservation-detail-text {
+            color: rgba(255, 255, 255, .82);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 14px;
+
+            line-height: 1.6;
+        }
+
+
+        /* =====================================================
+           FORMULARIO
+        ===================================================== */
+
+        .reservation-form {
+            padding: 55px 50px;
+        }
+
+
+        .reservation-form-heading {
+            margin-bottom: 35px;
+        }
+
+
+        .reservation-form-title {
+            margin: 0 0 10px;
+
+            color: #ffffff;
+
+            font-family: "Cormorant Garamond", serif;
+
+            font-size: clamp(38px, 4vw, 52px);
+            font-weight: 500;
+
+            line-height: 1;
+        }
+
+
+        .reservation-form-text {
+            margin: 0;
+
+            color: rgba(255, 255, 255, .55);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =====================================================
+           FORM LABELS
+        ===================================================== */
+
+        .reservation-form .form-label {
+            margin-bottom: 8px;
+
+            color: rgba(255, 255, 255, .78);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 12px;
+            font-weight: 600;
+
+            letter-spacing: .5px;
+        }
+
+
+        .reservation-form .form-label span {
+            color: #C9A66B;
+        }
+
+
+        /* =====================================================
+           INPUTS
+        ===================================================== */
+
+        .reservation-form .form-control,
+        .reservation-form .form-select {
+            min-height: 52px;
+
+            padding: 0 16px;
+
+            border:
+                1px solid rgba(255, 255, 255, .12);
+
+            border-radius: 10px;
+
+            background: rgba(255, 255, 255, .045);
+
+            color: #ffffff;
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 14px;
+
+            box-shadow: none;
+
+            transition:
+                border-color .3s ease,
+                background-color .3s ease;
+        }
+
+
+        .reservation-form textarea.form-control {
+            min-height: 120px;
+
+            padding-top: 15px;
+
+            resize: vertical;
+        }
+
+
+        .reservation-form .form-control::placeholder {
+            color: rgba(255, 255, 255, .32);
+        }
+
+
+        .reservation-form .form-control:focus,
+        .reservation-form .form-select:focus {
+            border-color: #C9A66B;
+
+            background: rgba(255, 255, 255, .07);
+
+            color: #ffffff;
+
+            box-shadow:
+                0 0 0 3px rgba(201, 166, 107, .08);
+        }
+
+
+        .reservation-form .form-select option {
+            background: #111114;
+            color: #ffffff;
+        }
+
+
+        /* =====================================================
+           AVISO
+        ===================================================== */
+
+        .reservation-note {
+            display: flex;
+            gap: 12px;
+
+            margin: 8px 0 0;
+
+            padding: 15px 17px;
+
+            border-left:
+                2px solid #C9A66B;
+
+            border-radius: 0 8px 8px 0;
+
+            background: rgba(201, 166, 107, .06);
+
+            color: rgba(255, 255, 255, .60);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 12px;
+
+            line-height: 1.7;
+        }
+
+
+        .reservation-note i {
+            flex-shrink: 0;
+
+            color: #C9A66B;
+
+            font-size: 15px;
+        }
+
+
+        /* =====================================================
+           BOTÓN
+        ===================================================== */
+
+        .reservation-submit {
+            min-height: 56px;
+
+            border: 0;
+
+            border-radius: 10px;
+
+            background: #C9A66B;
+
+            color: #0c0c0f;
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 13px;
+            font-weight: 700;
+
+            letter-spacing: .5px;
+
+            transition:
+                background-color .3s ease,
+                transform .3s ease,
+                box-shadow .3s ease;
+        }
+
+
+        .reservation-submit:hover {
+            background: #6A1B2B;
+
+            color: #ffffff;
+
+            transform: translateY(-2px);
+
+            box-shadow:
+                0 10px 30px rgba(0, 0, 0, .25);
+        }
+
+
+        /* =====================================================
+           WHATSAPP
+        ===================================================== */
+
+        .reservation-alternative {
+            max-width: 1250px;
+
+            margin: 35px auto 0;
+
+            padding: 25px 30px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 25px;
+
+            border:
+                1px solid rgba(255, 255, 255, .08);
+
+            border-radius: 16px;
+
+            background: rgba(255, 255, 255, .025);
+        }
+
+
+        .reservation-alternative-content h3 {
+            margin: 0 0 5px;
+
+            color: #ffffff;
+
+            font-family: "Cormorant Garamond", serif;
+
+            font-size: 25px;
+            font-weight: 500;
+        }
+
+
+        .reservation-alternative-content p {
+            margin: 0;
+
+            color: rgba(255, 255, 255, .55);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 13px;
+        }
+
+
+        .reservation-whatsapp {
+            min-height: 48px;
+
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            gap: 9px;
+
+            padding: 0 22px;
+
+            border:
+                1px solid rgba(201, 166, 107, .5);
+
+            border-radius: 10px;
+
+            color: #C9A66B;
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 12px;
+            font-weight: 700;
+
+            text-decoration: none;
+
+            white-space: nowrap;
+
+            transition:
+                background-color .3s ease,
+                color .3s ease;
+        }
+
+
+        .reservation-whatsapp:hover {
+            background: #C9A66B;
+
+            color: #0c0c0f;
+        }
+
+
+        /* =====================================================
+           MOBILE
+        ===================================================== */
+
+        @media (max-width: 991px) {
+
+            .reservation-info {
+                padding: 45px 35px;
+            }
+
+            .reservation-form {
+                padding: 45px 35px;
+            }
+
+        }
+
+
+        @media (max-width: 767px) {
+
+            .reservation-hero {
+                min-height: 400px;
+            }
+
+
+            .reservation-hero-content {
+                padding: 100px 10px 70px;
+            }
+
+
+            .reservation-hero-title {
+                font-size: 54px;
+            }
+
+
+            .reservation-main {
+                margin-top: -25px;
+
+                padding:
+                    0 12px 70px;
+            }
+
+
+            .reservation-card {
+                border-radius: 16px;
+            }
+
+
+            .reservation-info {
+                padding: 38px 25px;
+            }
+
+
+            .reservation-form {
+                padding: 38px 25px;
+            }
+
+
+            .reservation-form-title {
+                font-size: 42px;
+            }
+
+
+            .reservation-alternative {
+                flex-direction: column;
+
+                align-items: stretch;
+
+                padding: 22px;
+            }
+
+
+            .reservation-whatsapp {
+                width: 100%;
+            }
+
+        }
+
+
+        @media (max-width: 480px) {
+
+            .reservation-hero-title {
+                font-size: 48px;
+            }
+
+
+            .reservation-hero-description {
+                font-size: 14px;
+            }
+
+
+            .reservation-info-title {
+                font-size: 40px;
+            }
+
+
+            .reservation-form-title {
+                font-size: 38px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body class="reservation-page">
+
+
+<!-- =========================================================
+     NAVBAR
+========================================================= -->
+
+<div class="container-fluid p-0 nav-bar">
+
+    <nav class="navbar navbar-dark py-3">
+
+        <div class="container-fluid px-4 px-lg-5">
+
+
+            <!-- LOGO -->
+
+            <a
+                href="index.html"
+                class="navbar-brand m-0 text-decoration-none">
+
+                <img
+                    src="img/Vector.svg"
+                    alt="Cava de Volonté"
+                    class="navbar-logo">
+
+            </a>
+
+
+            <!-- HAMBURGER -->
+
+            <label
+                class="hamburger"
+                for="hamburger-toggle"
+                role="button"
+                aria-label="Abrir menú">
+
+                <input
+                    type="checkbox"
+                    id="hamburger-toggle"
+                    aria-label="Abrir menú"
+                >
+
+                <svg
+                    viewBox="0 0 32 32"
+                    aria-hidden="true">
+
+                    <path
+                        class="line line-top-bottom"
+                        d="M27 10 13 10C10.8 10 9 8.2 9 6 9 3.5 10.8 2 13 2 15.2 2 17 3.8 17 6L17 26C17 28.2 18.8 30 21 30 23.2 30 25 28.2 25 26 25 23.8 23.2 22 21 22L7 22">
+                    </path>
+
+                    <path
+                        class="line"
+                        d="M7 16 27 16">
+                    </path>
+
+                </svg>
+
+            </label>
+
+        </div>
+
+    </nav>
+
+</div>
+
+
+<!-- =========================================================
+     OFFCANVAS
+========================================================= -->
+
+<div
+    class="offcanvas offcanvas-end"
+    tabindex="-1"
+    id="navbarCava"
+    aria-labelledby="navbarCavaLabel">
+
+
+    <div class="offcanvas-header">
+    </div>
+
+
+    <div class="offcanvas-body">
+
+        <div class="navbar-nav">
+
+
+            <!-- CARTA -->
+
+            <a
+                href="index.html#nuestra-carta"
+                class="nav-item nav-link d-flex align-items-center">
+
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="28"
+                    height="28"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#C9A66B"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    class="me-2">
+
+                    <path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"></path>
+
+                    <path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"></path>
+
+                    <path d="m2.1 21.8 6.4-6.3"></path>
+
+                    <path d="m19 5-7 7"></path>
+
+                </svg>
+
+                <span>Carta</span>
+
+            </a>
+
+
+            <!-- EVENTOS -->
+
+            <a
+                href="eventos-privados.html"
+                class="nav-item nav-link d-flex align-items-center">
+
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#C9A66B"
+                    stroke-width="1.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    class="me-2">
+
+                    <path d="m3.173 8.18 11-5a2 2 0 0 1 2.647.993L18.56 8"></path>
+
+                    <path d="M6 10V8"></path>
+
+                    <path d="M6 14v1"></path>
+
+                    <path d="M6 19v2"></path>
+
+                    <rect
+                        x="2"
+                        y="8"
+                        width="20"
+                        height="13"
+                        rx="2">
+                    </rect>
+
+                </svg>
+
+                <span>Eventos privados</span>
+
+            </a>
+
+
+            <!-- COTIZACIÓN -->
+
+            <a
+                href="cotizacion.html"
+                class="nav-item nav-link d-flex align-items-center">
+
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#C9A66B"
+                    stroke-width="1.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    class="me-2">
+
+                    <path d="M12.127 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.125"></path>
+
+                    <path d="M14.62 17.8A2.25 2.25 0 1 1 18 14.836a2.25 2.25 1 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z"></path>
+
+                    <path d="M16 2v3"></path>
+
+                    <path d="M3 9h18"></path>
+
+                    <path d="M8 2v3"></path>
+
+                </svg>
+
+                <span>
+                    Cotización de eventos privados
+                </span>
+
+            </a>
+
+
+            <!-- RESERVAS -->
+
+            <a
+                href="reservas.html"
+                class="btn btn-primary rounded-pill fw-bold mt-4 d-flex align-items-center justify-content-center gap-2">
+
+                <span>Reservas</span>
+
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true">
+
+                    <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+
+                    <path d="M7 2v20"></path>
+
+                    <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path>
+
+                </svg>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     HERO RESERVAS
+========================================================= -->
+
+<section class="reservation-hero">
+
+    <div class="reservation-hero-content">
+
+        <span class="reservation-hero-subtitle">
+            CAVA DE VOLONTÉ
+        </span>
+
+        <h1 class="reservation-hero-title">
+            Tu mesa te espera
+        </h1>
+
+        <p class="reservation-hero-description">
+            Reservá tu lugar y preparate para disfrutar una experiencia
+            gastronómica pensada para compartir, celebrar y disfrutar.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     RESERVATION MAIN
+========================================================= -->
+
+<section
+    class="reservation-main"
+    id="reservas">
+
+    <div class="reservation-card">
+
+        <div class="row g-0">
+
+
+            <!-- =================================================
+                 INFORMACIÓN
+            ================================================== -->
+
+            <div class="col-lg-5">
+
+                <div class="reservation-info">
+
+                    <span class="reservation-info-subtitle">
+                        RESERVAS
+                    </span>
+
+                    <h2 class="reservation-info-title">
+                        Una mesa.
+                        Un momento.
+                        Una experiencia.
+                    </h2>
+
+                    <p class="reservation-info-text">
+                        Queremos que cada visita a Cava de Volonté sea
+                        especial. Completá el formulario y solicitá tu
+                        reserva de mesa.
+                    </p>
+
+
+                    <!-- UBICACIÓN -->
+
+                    <div class="reservation-detail">
+
+                        <div class="reservation-detail-icon">
+
+                            <i class="bi bi-geo-alt"></i>
+
+                        </div>
+
+                        <div class="reservation-detail-content">
+
+                            <span class="reservation-detail-title">
+                                Ubicación
+                            </span>
+
+                            <span class="reservation-detail-text">
+                                Calle Gral. Bustos &amp; Calle Lavalleja,
+                                Córdoba
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- HORARIO -->
+
+                    <div class="reservation-detail">
+
+                        <div class="reservation-detail-icon">
+
+                            <i class="bi bi-clock"></i>
+
+                        </div>
+
+                        <div class="reservation-detail-content">
+
+                            <span class="reservation-detail-title">
+                                Horario
+                            </span>
+
+                            <span class="reservation-detail-text">
+                                Lunes a domingo · 8:00 AM - 00:00
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- TELÉFONO -->
+
+                    <div class="reservation-detail">
+
+                        <div class="reservation-detail-icon">
+
+                            <i class="bi bi-telephone"></i>
+
+                        </div>
+
+                        <div class="reservation-detail-content">
+
+                            <span class="reservation-detail-title">
+                                Teléfono
+                            </span>
+
+                            <span class="reservation-detail-text">
+                                351 891 0280
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CAPACIDAD -->
+
+                    <div class="reservation-detail">
+
+                        <div class="reservation-detail-icon">
+
+                            <i class="bi bi-people"></i>
+
+                        </div>
+
+                        <div class="reservation-detail-content">
+
+                            <span class="reservation-detail-title">
+                                Grupos
+                            </span>
+
+                            <span class="reservation-detail-text">
+                                Hasta 19 personas por reserva.
+                                Para grupos mayores, ofrecemos
+                                eventos privados personalizados.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+<!-- =========================================================
+     FORMULARIO DE RESERVAS
+========================================================= -->
+
+<div class="col-lg-7">
+
+    <div class="reservation-form">
+
+        <div class="reservation-form-heading">
+
+            <h2 class="reservation-form-title">
+                Reservá tu mesa
+            </h2>
+
+            <p class="reservation-form-text">
+                Completá tus datos y elegí si querés asistir a uno de
+                nuestros eventos o realizar una reserva general.
+            </p>
+
+        </div>
+
+
+        <form id="reservationForm">
+
+            <div class="row g-3">
+
+
+                <!-- =================================================
+                     EVENTO
+                ================================================== -->
+
+                <div class="col-12">
+
+                    <label
+                        for="evento"
+                        class="form-label">
+
+                        Evento
+
+                        <span>*</span>
+
+                    </label>
+
+
+                    <select
+                        id="evento"
+                        name="evento"
+                        class="form-select"
+                        required>
+
+                        <option
+                            value=""
+                            selected
+                            disabled>
+
+                            Elegí un evento
+
+                        </option>
+
+                        <option value="general">
+                            Reserva general
+                        </option>
+
+                    </select>
+
+
+                    <small class="reservation-field-help">
+                        Si seleccionás un evento, la fecha y el horario
+                        se completarán automáticamente.
+                    </small>
+
+                </div>
+
+
+                <!-- =================================================
+                     NOMBRE
+                ================================================== -->
+
+                <div class="col-md-6">
+
+                    <label
+                        for="nombre"
+                        class="form-label">
+
+                        Nombre y apellido
+
+                        <span>*</span>
+
+                    </label>
+
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        class="form-control"
+                        placeholder="Nombre y apellido"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- =================================================
+                     EMAIL
+                ================================================== -->
+
+                <div class="col-md-6">
+
+                    <label
+                        for="email"
+                        class="form-label">
+
+                        Correo electrónico
+
+                        <span>*</span>
+
+                    </label>
+
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        class="form-control"
+                        placeholder="correo@ejemplo.com"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- =================================================
+                     TELÉFONO
+                ================================================== -->
+
+                <div class="col-md-6">
+
+                    <label
+                        for="telefono"
+                        class="form-label">
+
+                        Teléfono
+
+                        <span>*</span>
+
+                    </label>
+
+
+                    <input
+                        type="tel"
+                        id="telefono"
+                        name="telefono"
+                        class="form-control"
+                        placeholder="+54 9 351 123-4567"
+                        autocomplete="tel"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- =================================================
+                     PERSONAS
+                ================================================== -->
+
+                <div class="col-md-6">
+
+                    <label
+                        for="personas"
+                        class="form-label">
+
+                        Cantidad de personas
+
+                        <span>*</span>
+
+                    </label>
+
+
+                    <select
+                        id="personas"
+                        name="personas"
+                        class="form-select"
+                        required>
+
+                        <option
+                            value=""
+                            selected
+                            disabled>
+
+                            Elegí una cantidad
+
+                        </option>
+
+                        <option value="1">1 persona</option>
+                        <option value="2">2 personas</option>
+                        <option value="3">3 personas</option>
+                        <option value="4">4 personas</option>
+                        <option value="5">5 personas</option>
+                        <option value="6">6 personas</option>
+                        <option value="7">7 personas</option>
+                        <option value="8">8 personas</option>
+                        <option value="9">9 personas</option>
+                        <option value="10">10 personas</option>
+                        <option value="11">11 personas</option>
+                        <option value="12">12 personas</option>
+                        <option value="13">13 personas</option>
+                        <option value="14">14 personas</option>
+                        <option value="15">15 personas</option>
+                        <option value="16">16 personas</option>
+                        <option value="17">17 personas</option>
+                        <option value="18">18 personas</option>
+                        <option value="19">19 personas</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- =================================================
+                     FECHA
+                ================================================== -->
+
+                <div class="col-md-6">
+
+                    <label
+                        for="fecha"
+                        class="form-label">
+
+                        Fecha
+
+                        <span>*</span>
+
+                    </label>
+
+
+                    <input
+                        type="date"
+                        id="fecha"
+                        name="fecha"
+                        class="form-control"
+                        required
+                    >
+
+
+                    <small
+                        id="fechaHelp"
+                        class="reservation-field-help">
+
+                        Elegí la fecha de tu reserva.
+
+                    </small>
+
+                </div>
+
+
+                <!-- =================================================
+                     HORARIO
+                ================================================== -->
+
+                <div class="col-md-6">
+
+                    <label
+                        for="horario"
+                        class="form-label">
+
+                        Horario
+
+                        <span>*</span>
+
+                    </label>
+
+
+                    <select
+                        id="horario"
+                        name="horario"
+                        class="form-select"
+                        required>
+
+                        <option
+                            value=""
+                            selected
+                            disabled>
+
+                            Elegí un horario
+
+                        </option>
+
+                        <option value="08:00">08:00</option>
+                        <option value="08:30">08:30</option>
+                        <option value="09:00">09:00</option>
+                        <option value="09:30">09:30</option>
+                        <option value="10:00">10:00</option>
+                        <option value="10:30">10:30</option>
+                        <option value="11:00">11:00</option>
+                        <option value="11:30">11:30</option>
+                        <option value="12:00">12:00</option>
+                        <option value="12:30">12:30</option>
+                        <option value="13:00">13:00</option>
+                        <option value="13:30">13:30</option>
+                        <option value="14:00">14:00</option>
+                        <option value="14:30">14:30</option>
+                        <option value="15:00">15:00</option>
+                        <option value="15:30">15:30</option>
+                        <option value="16:00">16:00</option>
+                        <option value="16:30">16:30</option>
+                        <option value="17:00">17:00</option>
+                        <option value="17:30">17:30</option>
+                        <option value="18:00">18:00</option>
+                        <option value="18:30">18:30</option>
+                        <option value="19:00">19:00</option>
+                        <option value="19:30">19:30</option>
+                        <option value="20:00">20:00</option>
+                        <option value="20:30">20:30</option>
+                        <option value="21:00">21:00</option>
+                        <option value="21:30">21:30</option>
+                        <option value="22:00">22:00</option>
+                        <option value="22:30">22:30</option>
+                        <option value="23:00">23:00</option>
+                        <option value="23:30">23:30</option>
+
+                    </select>
+
+
+                    <small
+                        id="horarioHelp"
+                        class="reservation-field-help">
+
+                        Elegí el horario de tu reserva.
+
+                    </small>
+
+                </div>
+
+
+                <!-- =================================================
+                     COMENTARIOS
+                ================================================== -->
+
+                <div class="col-12">
+
+                    <label
+                        for="comentarios"
+                        class="form-label">
+
+                        Comentarios adicionales
+
+                    </label>
+
+
+                    <textarea
+                        id="comentarios"
+                        name="comentarios"
+                        class="form-control"
+                        rows="4"
+                        placeholder="Alergias, ocasión especial, pedidos especiales, etc."
+                    ></textarea>
+
+                </div>
+
+
+                <!-- =================================================
+                     AVISO
+                ================================================== -->
+
+                <div class="col-12">
+
+                    <div class="reservation-note">
+
+                        <i class="bi bi-info-circle"></i>
+
+                        <span>
+
+                            Las reservas son para grupos de hasta
+                            <strong>19 personas</strong>.
+
+                            Para grupos de 20 personas o más,
+                            realizá una cotización de evento privado.
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     BOTÓN
+                ================================================== -->
+
+                <div class="col-12 pt-2">
+
+                    <button
+                        type="submit"
+                        class="btn reservation-submit w-100">
+
+                        Solicitar reserva
+
+                    </button>
+
+                </div>
+
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+    <!-- =====================================================
+         WHATSAPP ALTERNATIVE
+    ====================================================== -->
+
+    <div class="reservation-alternative">
+
+        <div class="reservation-alternative-content">
+
+            <h3>
+                ¿Preferís contactarnos directamente?
+            </h3>
+
+            <p>
+                También podés escribirnos por WhatsApp para consultar
+                disponibilidad.
+            </p>
+
+        </div>
+
+
+        <a
+            href="https://wa.me/5493518910280"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="reservation-whatsapp">
+
+            <i class="bi bi-whatsapp"></i>
+
+            Consultar por WhatsApp
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<div class="container-fluid footer text-white mt-5 pt-5 px-0 position-relative overlay-top">
+
+    <div class="row mx-0 pt-5 px-sm-3 px-lg-5 mt-4">
+
+
+        <!-- CONTACTO -->
+
+        <div class="col-lg-3 col-md-6 mb-5">
+
+            <h4 class="text-white text-uppercase mb-4">
+                Contacto
+            </h4>
+
+            <p>
+
+                <i
+                    class="bi bi-geo-alt"
+                    style="color:#C9A66B;">
+                </i>
+
+                Calle Gral. Bustos &amp; Calle Lavalleja,
+                Córdoba
+
+            </p>
+
+
+            <p>
+
+                <i
+                    class="bi bi-telephone"
+                    style="color:#C9A66B;">
+                </i>
+
+                351 891 0280
+
+            </p>
+
+
+            <p class="m-0">
+
+                <i
+                    class="bi bi-clock"
+                    style="color:#C9A66B;">
+                </i>
+
+                Lunes a domingo · 8:00 AM - 00:00
+
+            </p>
+
+        </div>
+
+
+        <!-- REDES -->
+
+        <div class="col-lg-3 col-md-6 mb-5">
+
+            <h4
+                class="text-white text-uppercase mb-4"
+                style="letter-spacing:3px;">
+
+                Seguinos
+
+            </h4>
+
+            <p>
+                Seguinos y descubrí la experiencia
+                Cava de Volonté.
+            </p>
+
+
+            <div class="d-flex justify-content-start social-icons">
+
+
+                <!-- INSTAGRAM -->
+
+                <a
+                    class="btn btn-outline-light btn-lg-square me-2 social-btn"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram">
+
+                    <i class="bi bi-instagram"></i>
+
+                </a>
+
+
+                <!-- WHATSAPP -->
+
+                <a
+                    class="btn btn-outline-light btn-lg-square me-2 social-btn"
+                    href="https://wa.me/5493518910280"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="WhatsApp">
+
+                    <i class="bi bi-whatsapp"></i>
+
+                </a>
+
+
+                <!-- FACEBOOK -->
+
+                <a
+                    class="btn btn-outline-light btn-lg-square me-2 social-btn"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
+
+                    <i class="bi bi-facebook"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- HORARIOS -->
+
+        <div class="col-lg-3 col-md-6 mb-5">
+
+            <h4 class="text-white text-uppercase mb-4">
+                Horarios
+            </h4>
+
+            <h6 class="text-white text-uppercase">
+                Lunes a domingo
+            </h6>
+
+            <p class="mb-0">
+                8:00 AM - 00:00
+            </p>
+
+        </div>
+
+
+        <!-- MAPA -->
+
+        <div class="col-lg-3 col-md-6 mb-5">
+
+            <h4 class="text-white text-uppercase mb-4">
+                Encontranos
+            </h4>
+
+            <div class="footer-map">
+
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3405.4469203169983!2d-64.1867658!3d-31.4018105!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9432bd52939b4743%3A0x34a3f41d161549c5!2sCava%20De%20Volonte!5e0!3m2!1ses!2sar!4v1788247985426!5m2!1ses!2sar"
+                    width="100%"
+                    height="180"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- COPYRIGHT -->
+
+    <div
+        class="container-fluid text-center text-white border-top mt-4 py-4 px-sm-3 px-md-5"
+        style="border-color:rgba(255,255,255,.1)!important;">
+
+        <p class="mb-0 text-white">
+            © 2026 Cava de Volonte. Todos los derechos reservados.
+        </p>
+
+        <p class="mt-3 mb-0 text-white">
+
+            By
+
+            <a
+                class="fw-bold"
+                href="https://guillemartinez.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                ANDES SOLUTIONS
+
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     BACK TO TOP
+========================================================= -->
+
+<a
+    href="#"
+    class="btn btn-lg btn-primary btn-lg-square back-to-top">
+
+    <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="40"
+        height="40"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="#C9A66B"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round">
+
+        <path d="m18 15-6-6-6 6"/>
+
+    </svg>
+
+</a>
+
+
+<!-- =========================================================
+     SCRIPTS
+========================================================= -->
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="lib/easing/easing.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/main.js"></script>
+
+<script src="js/reservas.js"></script>
+
+
+</body>
+
+</html>
