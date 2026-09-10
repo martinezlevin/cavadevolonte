@@ -10640,22 +10640,42 @@ h6,
         text-align: center;
     }
 
-
     /* =========================
-       FILTROS
+       FILTROS — SCROLL HORIZONTAL EN CELULAR
     ========================= */
 
     .menu-filters {
-        margin-bottom: 30px;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
 
         gap: 4px;
+
+        width: 100%;
+
+        margin-bottom: 30px;
+
+        padding: 0 16px 8px;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        scrollbar-width: none;
+
+        -webkit-overflow-scrolling: touch;
     }
 
+    .menu-filters::-webkit-scrollbar {
+        display: none;
+    }
 
     .menu-filter {
+        flex: 0 0 auto;
+
         padding: 8px 11px;
 
         font-size: 14px;
+
+        white-space: nowrap;
     }
 }
 
@@ -10706,9 +10726,8 @@ h6,
 
 
     .menu-filter {
-        padding: 7px 9px;
-
-        font-size: 13px;
+        padding: 8px 11px;
+        font-size: 14px;
     }
 }
 
