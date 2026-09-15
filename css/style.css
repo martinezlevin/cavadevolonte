@@ -9569,6 +9569,65 @@ h6,
     background-size: cover;
 }
 
+/* Redes sociales expandibles del footer. */
+.footer .social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.footer .social-btn {
+    align-items: center;
+    background-color: #3B2C26;
+    border: 1px solid #3B2C26;
+    border-radius: 50%;
+    color: #fff;
+    display: flex;
+    height: 45px;
+    justify-content: center;
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+    text-decoration: none;
+    transition: width .4s, border-radius .4s, background-color .4s;
+    width: 45px;
+}
+
+.footer .social-btn:hover,
+.footer .social-btn:focus-visible {
+    gap: 8px;
+    background-color: #C9A66B;
+    border-color: #C9A66B;
+    border-radius: 30px;
+    color: #3B2C26;
+    width: 130px;
+}
+
+.footer .social-btn i {
+    font-size: 1.5em;
+    transition: opacity .3s;
+}
+
+.footer .social-btn:hover i,
+.footer .social-btn:focus-visible i {
+    color: #3B2C26;
+    opacity: 1;
+}
+
+.footer .social-btn .social-label {
+    color: #fff;
+    font-weight: 600;
+    opacity: 0;
+    position: absolute;
+    transition: opacity .4s;
+}
+
+.footer .social-btn:hover .social-label,
+.footer .social-btn:focus-visible .social-label {
+    color: #3B2C26;
+    opacity: 1;
+    position: static;
+}
+
 .navbar::before,
 .navbar::after {
   content: none !important;
