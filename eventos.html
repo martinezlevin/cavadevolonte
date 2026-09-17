@@ -1,0 +1,3685 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <title>Eventos | Cava de Volonté</title>
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <!-- SEO -->
+
+    <meta
+        name="keywords"
+        content="Cava de Volonté, eventos, eventos privados, Córdoba, gastronomía"
+    >
+
+    <meta
+        name="description"
+        content="Descubrí las propuestas de eventos y celebraciones de Cava de Volonté."
+    >
+
+    <!-- Favicon -->
+
+    <link
+        href="img/favicon.ico"
+        rel="icon"
+    >
+
+
+    <!-- =========================================================
+         GOOGLE FONTS
+    ========================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Raleway:wght@400;500;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         BOOTSTRAP
+    ========================================================== -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous"
+    >
+
+
+    <!-- Bootstrap Icons -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+
+    <!-- =========================================================
+         CUSTOM CSS
+    ========================================================== -->
+
+    <link
+        href="css/style.css"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         COTIZACIÓN CSS
+    ========================================================== -->
+
+    <style>
+
+        /* =====================================================
+           COTIZACIONES PAGE
+        ===================================================== */
+
+        .quotation-page {
+            background: #0c0c0f;
+            color: #ffffff;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .quotation-hero {
+
+            position: relative;
+
+            min-height: 500px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    rgba(12, 12, 15, .42),
+                    rgba(12, 12, 15, .88)
+                ),
+                url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1800&q=85")
+                center center / cover no-repeat;
+
+            text-align: center;
+
+        }
+
+
+        .quotation-hero::after {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    to bottom,
+                    rgba(12, 12, 15, .10),
+                    #0c0c0f
+                );
+
+            pointer-events: none;
+
+        }
+
+
+        .quotation-hero-content {
+
+            position: relative;
+
+            z-index: 2;
+
+            width: min(900px, 90%);
+
+            padding: 110px 20px 90px;
+
+        }
+
+
+        .quotation-hero-subtitle {
+
+            display: block;
+
+            margin-bottom: 16px;
+
+            color: #C9A66B;
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 12px;
+
+            font-weight: 700;
+
+            letter-spacing: 4px;
+
+            text-transform: uppercase;
+
+        }
+
+
+        .quotation-hero-title {
+
+            margin: 0 0 22px;
+
+            color: #ffffff;
+
+            font-family: "Cormorant Garamond", serif;
+
+            font-size: clamp(52px, 7vw, 88px);
+
+            font-weight: 500;
+
+            line-height: .95;
+
+        }
+
+
+        .quotation-hero-description {
+
+            max-width: 680px;
+
+            margin: 0 auto;
+
+            color: rgba(255, 255, 255, .78);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 16px;
+
+            line-height: 1.8;
+
+        }
+
+
+        /* =====================================================
+           MAIN
+        ===================================================== */
+
+        .quotation-main {
+
+            position: relative;
+
+            margin-top: -45px;
+
+            padding: 0 20px 100px;
+
+            z-index: 5;
+
+        }
+
+
+        .quotation-card {
+
+            max-width: 1250px;
+
+            margin: 0 auto;
+
+            overflow: hidden;
+
+            border:
+                1px solid rgba(201, 166, 107, .20);
+
+            border-radius: 22px;
+
+            background: #111114;
+
+            box-shadow:
+                0 30px 80px rgba(0, 0, 0, .35);
+
+        }
+
+
+        /* =====================================================
+           LEFT INFORMATION
+        ===================================================== */
+
+        .quotation-info {
+
+            height: 100%;
+
+            padding: 55px 50px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(106, 27, 43, .97),
+                    rgba(59, 44, 38, .97)
+                );
+
+        }
+
+
+        .quotation-info-subtitle {
+
+            display: block;
+
+            margin-bottom: 12px;
+
+            color: #C9A66B;
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            letter-spacing: 3px;
+
+            text-transform: uppercase;
+
+        }
+
+
+        .quotation-info-title {
+
+            margin: 0 0 22px;
+
+            color: #ffffff;
+
+            font-family: "Cormorant Garamond", serif;
+
+            font-size: clamp(38px, 4vw, 55px);
+
+            font-weight: 500;
+
+            line-height: 1;
+
+        }
+
+
+        .quotation-info-text {
+
+            margin-bottom: 40px;
+
+            color: rgba(255, 255, 255, .78);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 15px;
+
+            line-height: 1.8;
+
+        }
+
+
+        /* =====================================================
+           BENEFITS
+        ===================================================== */
+
+        .quotation-benefit {
+
+            display: flex;
+
+            gap: 16px;
+
+            margin-bottom: 25px;
+
+            padding-bottom: 25px;
+
+            border-bottom:
+                1px solid rgba(255, 255, 255, .12);
+
+        }
+
+
+        .quotation-benefit:last-child {
+
+            margin-bottom: 0;
+
+            padding-bottom: 0;
+
+            border-bottom: 0;
+
+        }
+
+
+        .quotation-benefit-icon {
+
+            width: 42px;
+            height: 42px;
+
+            flex-shrink: 0;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            border:
+                1px solid rgba(201, 166, 107, .45);
+
+            border-radius: 50%;
+
+            color: #C9A66B;
+
+            font-size: 17px;
+
+        }
+
+
+        .quotation-benefit-content {
+
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 4px;
+
+        }
+
+
+        .quotation-benefit-title {
+
+            color: #C9A66B;
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            letter-spacing: 1.5px;
+
+            text-transform: uppercase;
+
+        }
+
+
+        .quotation-benefit-text {
+
+            color: rgba(255, 255, 255, .78);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 14px;
+
+            line-height: 1.6;
+
+        }
+
+
+        /* =====================================================
+           FORM
+        ===================================================== */
+
+        .quotation-form {
+
+            padding: 55px 50px;
+
+        }
+
+
+        .quotation-form-heading {
+
+            margin-bottom: 35px;
+
+        }
+
+
+        .quotation-form-title {
+
+            margin: 0 0 10px;
+
+            color: #ffffff;
+
+            font-family: "Cormorant Garamond", serif;
+
+            font-size: clamp(38px, 4vw, 52px);
+
+            font-weight: 500;
+
+            line-height: 1;
+
+        }
+
+
+        .quotation-form-text {
+
+            margin: 0;
+
+            color: rgba(255, 255, 255, .55);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+
+        }
+
+
+        /* =====================================================
+           LABELS
+        ===================================================== */
+
+        .quotation-form .form-label {
+
+            margin-bottom: 8px;
+
+            color: rgba(255, 255, 255, .78);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 12px;
+
+            font-weight: 600;
+
+            letter-spacing: .5px;
+
+        }
+
+
+        .quotation-form .form-label span {
+
+            color: #C9A66B;
+
+        }
+
+
+        /* =====================================================
+           INPUTS
+        ===================================================== */
+
+        .quotation-form .form-control,
+        .quotation-form .form-select {
+
+            min-height: 52px;
+
+            padding: 0 16px;
+
+            border:
+                1px solid rgba(255, 255, 255, .12);
+
+            border-radius: 10px;
+
+            background: rgba(255, 255, 255, .045);
+
+            color: #ffffff;
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 14px;
+
+            box-shadow: none;
+
+            transition:
+                border-color .3s ease,
+                background-color .3s ease;
+
+        }
+
+
+        .quotation-form textarea.form-control {
+
+            min-height: 130px;
+
+            padding-top: 15px;
+
+            resize: vertical;
+
+        }
+
+
+        .quotation-form .form-control::placeholder {
+
+            color: rgba(255, 255, 255, .32);
+
+        }
+
+
+        .quotation-form .form-control:focus,
+        .quotation-form .form-select:focus {
+
+            border-color: #C9A66B;
+
+            background: rgba(255, 255, 255, .07);
+
+            color: #ffffff;
+
+            box-shadow:
+                0 0 0 3px rgba(201, 166, 107, .08);
+
+        }
+
+
+        .quotation-form .form-select option {
+
+            background: #111114;
+
+            color: #ffffff;
+
+        }
+
+
+        /* =====================================================
+           HELP TEXT
+        ===================================================== */
+
+        .quotation-field-help {
+
+            display: block;
+
+            margin-top: 7px;
+
+            color: rgba(255, 255, 255, .38);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 11px;
+
+            line-height: 1.5;
+
+        }
+
+
+        /* =====================================================
+           MINIMUM GUESTS NOTICE
+        ===================================================== */
+
+        .quotation-note {
+
+            display: flex;
+
+            gap: 12px;
+
+            margin: 8px 0 0;
+
+            padding: 15px 17px;
+
+            border-left:
+                2px solid #C9A66B;
+
+            border-radius: 0 8px 8px 0;
+
+            background:
+                rgba(201, 166, 107, .06);
+
+            color: rgba(255, 255, 255, .60);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 12px;
+
+            line-height: 1.7;
+
+        }
+
+
+        .quotation-note i {
+
+            flex-shrink: 0;
+
+            color: #C9A66B;
+
+            font-size: 15px;
+
+        }
+
+
+        /* =====================================================
+           BUTTON
+        ===================================================== */
+
+        .quotation-submit {
+
+            min-height: 56px;
+
+            border: 0;
+
+            border-radius: 10px;
+
+            background: #C9A66B;
+
+            color: #0c0c0f;
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 13px;
+
+            font-weight: 700;
+
+            letter-spacing: .5px;
+
+            transition:
+                background-color .3s ease,
+                transform .3s ease,
+                box-shadow .3s ease;
+
+        }
+
+
+        .quotation-submit:hover {
+
+            background: #6A1B2B;
+
+            color: #ffffff;
+
+            transform: translateY(-2px);
+
+            box-shadow:
+                0 10px 30px rgba(0, 0, 0, .25);
+
+        }
+
+
+        /* =====================================================
+           WHATSAPP ALTERNATIVE
+        ===================================================== */
+
+        .quotation-alternative {
+
+            max-width: 1250px;
+
+            margin: 35px auto 0;
+
+            padding: 25px 30px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 25px;
+
+            border:
+                1px solid rgba(255, 255, 255, .08);
+
+            border-radius: 16px;
+
+            background:
+                rgba(255, 255, 255, .025);
+
+        }
+
+
+        .quotation-alternative-content h3 {
+
+            margin: 0 0 5px;
+
+            color: #ffffff;
+
+            font-family: "Cormorant Garamond", serif;
+
+            font-size: 25px;
+
+            font-weight: 500;
+
+        }
+
+
+        .quotation-alternative-content p {
+
+            margin: 0;
+
+            color: rgba(255, 255, 255, .55);
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 13px;
+
+        }
+
+
+        .quotation-whatsapp {
+
+            min-height: 48px;
+
+            display: inline-flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            gap: 9px;
+
+            padding: 0 22px;
+
+            border:
+                1px solid rgba(201, 166, 107, .5);
+
+            border-radius: 10px;
+
+            color: #C9A66B;
+
+            font-family: "Raleway", sans-serif;
+
+            font-size: 12px;
+
+            font-weight: 700;
+
+            text-decoration: none;
+
+            white-space: nowrap;
+
+            transition:
+                background-color .3s ease,
+                color .3s ease;
+
+        }
+
+
+        .quotation-whatsapp:hover,
+        .quotation-whatsapp:focus-visible {
+
+            background: #C9A66B;
+
+            color: #0c0c0f;
+
+            text-decoration: none !important;
+
+        }
+
+
+        /* =====================================================
+           MOBILE
+        ===================================================== */
+
+        @media (max-width: 991px) {
+
+            .quotation-info {
+
+                padding: 45px 35px;
+
+            }
+
+
+            .quotation-form {
+
+                padding: 45px 35px;
+
+            }
+
+        }
+
+
+        @media (max-width: 767px) {
+
+            .quotation-hero {
+
+                min-height: 430px;
+
+            }
+
+
+            .quotation-hero-content {
+
+                padding: 100px 10px 70px;
+
+            }
+
+
+            .quotation-hero-title {
+
+                font-size: 54px;
+
+            }
+
+
+            .quotation-hero-description {
+
+                font-size: 14px;
+
+            }
+
+
+            .quotation-main {
+
+                margin-top: -25px;
+
+                padding:
+                    0 12px 70px;
+
+            }
+
+
+            .quotation-card {
+
+                border-radius: 16px;
+
+            }
+
+
+            .quotation-info {
+
+                padding: 38px 25px;
+
+            }
+
+
+            .quotation-form {
+
+                padding: 38px 25px;
+
+            }
+
+
+            .quotation-form-title {
+
+                font-size: 42px;
+
+            }
+
+
+            .quotation-alternative {
+
+                flex-direction: column;
+
+                align-items: stretch;
+
+                padding: 22px;
+
+            }
+
+
+            .quotation-whatsapp {
+
+                width: 100%;
+
+            }
+
+        }
+
+
+        @media (max-width: 480px) {
+
+            .quotation-hero-title {
+
+                font-size: 47px;
+
+            }
+
+
+            .quotation-info-title {
+
+                font-size: 40px;
+
+            }
+
+
+            .quotation-form-title {
+
+                font-size: 38px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body class="eventos-page">
+
+
+<!-- =========================================================
+     NAVBAR
+========================================================= -->
+
+<div class="container-fluid p-0 nav-bar">
+
+    <nav class="navbar navbar-dark py-3">
+
+        <div class="container-fluid px-4 px-lg-5">
+
+
+            <!-- LOGO -->
+
+            <a
+                href="index.html"
+                class="navbar-brand m-0 text-decoration-none">
+
+                <img
+                    src="img/Vector.svg"
+                    alt="Cava de Volonté"
+                    class="navbar-logo">
+
+            </a>
+
+
+            <!-- HAMBURGER -->
+
+            <label
+                class="hamburger"
+                for="hamburger-toggle"
+                role="button"
+                aria-label="Abrir menú">
+
+                <input
+                    type="checkbox"
+                    id="hamburger-toggle"
+                    aria-label="Abrir menú"
+                >
+
+                <svg
+                    viewBox="0 0 32 32"
+                    aria-hidden="true">
+
+                    <path
+                        class="line line-top-bottom"
+                        d="M27 10 13 10C10.8 10 9 8.2 9 6 9 3.5 10.8 2 13 2 15.2 2 17 3.8 17 6L17 26C17 28.2 18.8 30 21 30 23.2 30 25 28.2 25 26 25 23.8 23.2 22 21 22L7 22">
+                    </path>
+
+                    <path
+                        class="line"
+                        d="M7 16 27 16">
+                    </path>
+
+                </svg>
+
+            </label>
+
+        </div>
+
+    </nav>
+
+</div>
+
+
+<!-- =========================================================
+     OFFCANVAS
+========================================================= -->
+
+<div
+    class="offcanvas offcanvas-end"
+    tabindex="-1"
+    id="navbarCava"
+    aria-labelledby="navbarCavaLabel">
+
+
+    <div class="offcanvas-header">
+    </div>
+
+
+    <div class="offcanvas-body">
+
+        <div class="navbar-nav">
+
+
+            <!-- CARTA -->
+
+            <a
+                href="index.html#nuestra-carta"
+                class="nav-item nav-link d-flex align-items-center">
+
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="28"
+                    height="28"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#C9A66B"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    class="me-2">
+
+                    <path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"></path>
+
+                    <path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"></path>
+
+                    <path d="m2.1 21.8 6.4-6.3"></path>
+
+                    <path d="m19 5-7 7"></path>
+
+                </svg>
+
+                <span>Carta</span>
+
+            </a>
+
+
+            <!-- EVENTOS -->
+
+            <a
+                href="eventos.html"
+                class="nav-item nav-link d-flex align-items-center">
+
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#C9A66B"
+                    stroke-width="1.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    class="me-2">
+
+                    <path d="m3.173 8.18 11-5a2 2 0 0 1 2.647.993L18.56 8"></path>
+
+                    <path d="M6 10V8"></path>
+
+                    <path d="M6 14v1"></path>
+
+                    <path d="M6 19v2"></path>
+
+                    <rect
+                        x="2"
+                        y="8"
+                        width="20"
+                        height="13"
+                        rx="2">
+                    </rect>
+
+                </svg>
+
+                <span>
+                    Nuestros eventos
+                </span>
+
+            </a>
+
+
+            <!-- COTIZACIÓN -->
+
+            <a
+                href="cotizacion.html"
+                class="nav-item nav-link d-flex align-items-center">
+
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#C9A66B"
+                    stroke-width="1.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    class="me-2">
+
+                    <path d="M12.127 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.125"></path>
+
+                    <path d="M14.62 17.8A2.25 2.25 0 1 1 18 14.836a2.25 2.25 1 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z"></path>
+
+                    <path d="M16 2v3"></path>
+
+                    <path d="M3 9h18"></path>
+
+                    <path d="M8 2v3"></path>
+
+                </svg>
+
+                <span>
+                    Cotización de eventos privados
+                </span>
+
+            </a>
+
+
+            <!-- RESERVAS -->
+
+            <a
+                href="reservas.html#reservationForm"
+                class="btn btn-primary rounded-pill fw-bold mt-4 d-flex align-items-center justify-content-center gap-2">
+
+                <span>
+                    Reservas
+                </span>
+
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true">
+
+                    <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+
+                    <path d="M7 2v20"></path>
+
+                    <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path>
+
+                </svg>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="eventos-hero">
+
+    <div class="eventos-hero-content">
+
+        <span class="eventos-hero-subtitle">CAVA DE VOLONTÉ · EXPERIENCIAS PARA COMPARTIR</span>
+
+        <h1 class="eventos-hero-title">
+            ¿Qué estás buscando<br>
+            <em>hoy?</em>
+        </h1>
+
+        <p class="eventos-hero-description">
+            Elegí un camino y te mostramos la propuesta ideal para tu momento.
+        </p>
+
+        <div class="eventos-paths" aria-label="Elegí el tipo de evento que buscás">
+
+            <button class="event-path-card" type="button" data-event-path="cava">
+                <span class="event-path-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg></span>
+                <span class="event-path-copy">
+                    <strong>Quiero vivir una experiencia Cava</strong>
+                    <small>Menús y propuestas listas para disfrutar</small>
+                </span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-right"><path d="M18 8L22 12L18 16"/><path d="M2 12H22"/></svg>
+            </button>
+
+            <button class="event-path-card" type="button" data-event-path="privados">
+                <span class="event-path-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-balloon"><path d="M12 16v1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v1"/><path d="M12 6a2 2 0 0 1 2 2"/><path d="M18 8c0 4-3.5 8-6 8s-6-4-6-8a6 6 0 0 1 12 0"/></svg></span>
+                <span class="event-path-copy">
+                    <strong>Quiero organizar un evento privado</strong>
+                    <small>Una celebración diseñada a tu medida</small>
+                </span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-right"><path d="M18 8L22 12L18 16"/><path d="M2 12H22"/></svg>
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+     PROPUESTAS DE EVENTOS
+===================================================== -->
+
+<section class="eventos-propuestas" id="propuestas">
+
+
+<div class="container">
+
+        <!-- =================================================
+             EVENTOS CAVA
+        ================================================== -->
+
+        <div
+            class="eventos-content active"
+            data-event-content="cava">
+
+            <div class="eventos-section-intro">
+
+                <div>
+                    <span>PROPUESTAS CAVA DE VOLONTÉ</span>
+
+                    <h3>
+                        Experiencias para cada momento
+                    </h3>
+                </div>
+
+                <p>
+                    Elegí una de nuestras propuestas gastronómicas
+                    según el día y horario de tu evento.
+                </p>
+
+            </div>
+
+
+            <div class="eventos-grid eventos-grid-cava">
+
+
+                <!-- =================================================
+                     CARD 1 — MENÚ EJECUTIVO
+                ================================================== -->
+
+                <article class="evento-card evento-card-featured">
+
+                    <div class="evento-card-image">
+
+                        <img
+                            src="img/bg5.webp"
+                            alt="Menú Ejecutivo en Cava de Volonté">
+
+                        <span class="evento-card-number">
+                            01
+                        </span>
+
+                    </div>
+
+                    <div class="evento-card-body">
+
+                        <span class="evento-capacidad">
+                            LUNES A VIERNES · MEDIODÍA
+                        </span>
+
+                        <h3>
+                            Menú Ejecutivo
+                        </h3>
+
+                        <p class="evento-descripcion">
+                            Una propuesta pensada para disfrutar
+                            de la gastronomía de Cava de Volonté
+                            durante el mediodía.
+                        </p>
+
+                        <div class="evento-divider"></div>
+
+                        <div class="evento-meta">
+
+                            <span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                                Mediodía
+                            </span>
+
+                            <span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg>
+                                A medida
+                            </span>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="evento-link evento-select-btn"
+                            data-evento="menu-ejecutivo">
+
+                            Elegir propuesta
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-right"><path d="M18 8L22 12L18 16"/><path d="M2 12H22"/></svg>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =================================================
+                     CARD 2 — EJECUTIVO NOCTURNO
+                ================================================== -->
+
+                <article class="evento-card">
+
+                    <div class="evento-card-image">
+
+                        <img
+                            src="img/cards/card-1.jpg"
+                            alt="Ejecutivo Nocturno en Cava de Volonté">
+
+                        <span class="evento-card-number">
+                            02
+                        </span>
+
+                    </div>
+
+                    <div class="evento-card-body">
+
+                        <span class="evento-capacidad">
+                            LUNES A MIÉRCOLES · NOCHE
+                        </span>
+
+                        <h3>
+                            Ejecutivo Nocturno
+                        </h3>
+
+                        <p class="evento-descripcion">
+                            Una experiencia gastronómica pensada
+                            para encuentros nocturnos, reuniones
+                            y celebraciones especiales.
+                        </p>
+
+                        <div class="evento-divider"></div>
+
+                        <div class="evento-meta">
+
+                            <span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+                                Noche
+                            </span>
+
+                            <span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M8 13h.01"/><path d="M12 13h.01"/><path d="M16 13h.01"/><path d="M8 17h.01"/><path d="M12 17h.01"/><path d="M16 17h.01"/></svg>
+                                Lun. a Mié.
+                            </span>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="evento-link evento-select-btn"
+                            data-evento="ejecutivo-nocturno">
+
+                            Elegir propuesta
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-right"><path d="M18 8L22 12L18 16"/><path d="M2 12H22"/></svg>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =================================================
+                     CARD 3 — SOMMELIER
+                ================================================== -->
+
+                <article class="evento-card">
+
+                    <div class="evento-card-image">
+
+                        <img
+                            src="img/food/whisky.webp"
+                            alt="Servicio de Sommelier en Cava de Volonté">
+
+                        <span class="evento-card-number">
+                            03
+                        </span>
+
+                    </div>
+
+                    <div class="evento-card-body">
+
+                        <span class="evento-capacidad">
+                            VIERNES Y SÁBADOS · NOCHE
+                        </span>
+
+                        <h3>
+                            Servicio de Sommelier
+                        </h3>
+
+                        <p class="evento-descripcion">
+                            Una propuesta para disfrutar la noche
+                            acompañando la experiencia gastronómica
+                            con una selección de vinos.
+                        </p>
+
+                        <div class="evento-divider"></div>
+
+                        <div class="evento-meta">
+
+                            <span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+                                Noche
+                            </span>
+
+                            <span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wine"><path d="M8 22h8"/><path d="M7 10h10"/><path d="M12 15v7"/><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></svg>
+                                Vinos
+                            </span>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="evento-link evento-select-btn"
+                            data-evento="servicio-sommelier">
+
+                            Elegir propuesta
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-right"><path d="M18 8L22 12L18 16"/><path d="M2 12H22"/></svg>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =================================================
+                     CARD 4 — PARRILLADA
+                ================================================== -->
+
+                <article class="evento-card">
+
+                    <div class="evento-card-image">
+
+                        <img
+                            src="img/2.webp"
+                            alt="Parrillada Libre en Cava de Volonté">
+
+                        <span class="evento-card-number">
+                            04
+                        </span>
+
+                    </div>
+
+                    <div class="evento-card-body">
+
+                        <span class="evento-capacidad">
+                            SÁBADOS Y DOMINGOS · MEDIODÍA
+                        </span>
+
+                        <h3>
+                            Parrillada Libre
+                        </h3>
+
+                        <p class="evento-descripcion">
+                            Una propuesta para compartir el fin de
+                            semana alrededor de una experiencia
+                            gastronómica abundante y relajada.
+                        </p>
+
+                        <div class="evento-divider"></div>
+
+                        <div class="evento-meta">
+
+                            <span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                                Mediodía
+                            </span>
+
+                            <span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-flame"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/></svg>
+                                Parrilla
+                            </span>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="evento-link evento-select-btn"
+                            data-evento="parrillada-libre">
+
+                            Elegir propuesta
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-right"><path d="M18 8L22 12L18 16"/><path d="M2 12H22"/></svg>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- =================================================
+                 CONTACTO CAVA
+            ================================================== -->
+
+            <div class="eventos-contact">
+
+                <div class="eventos-contact-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle-heart"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/><path d="M7.828 13.07A3 3 0 0 1 12 8.764a3 3 0 0 1 5.004 2.224 3 3 0 0 1-.832 2.083l-3.447 3.62a1 1 0 0 1-1.45-.001z"/></svg>
+                </div>
+
+                <div class="eventos-contact-text">
+
+                    <span>
+                        ¿TENÉS UNA IDEA EN MENTE?
+                    </span>
+
+                    <h4>
+                        También creamos propuestas personalizadas.
+                    </h4>
+
+                </div>
+
+                <a
+                    href="https://wa.me/5493518910280"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="eventos-contact-btn">
+
+                    Consultar
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-right"><path d="M18 8L22 12L18 16"/><path d="M2 12H22"/></svg>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             EVENTOS PRIVADOS
+        ================================================== -->
+
+        <div
+            class="eventos-content"
+            data-event-content="privados">
+
+            <div class="eventos-section-intro">
+
+                <div>
+
+                    <span>
+                        EVENTOS PRIVADOS
+                    </span>
+
+                    <h3>
+                        Una celebración pensada para vos
+                    </h3>
+
+                </div>
+
+                <p>
+                    Diseñamos cada detalle para que tu evento
+                    tenga su propia identidad.
+                </p>
+
+            </div>
+
+
+            <div class="eventos-grid eventos-grid-privados">
+
+
+                <!-- =================================================
+                     CARD 1
+                ================================================== -->
+
+                <article class="evento-card">
+
+                    <div class="evento-card-image">
+
+                        <img
+                            src="img/cards/card-3.jpg"
+                            alt="Celebración íntima en Cava de Volonté">
+
+                        <span class="evento-card-number">
+                            01
+                        </span>
+
+                    </div>
+
+                    <div class="evento-card-body">
+
+                        <span class="evento-capacidad">
+                            HASTA 20 PERSONAS
+                        </span>
+
+                        <h3>
+                            Celebración íntima
+                        </h3>
+
+                        <p class="evento-descripcion">
+                            Una propuesta pensada para celebrar
+                            momentos especiales en un ambiente
+                            exclusivo y cuidado.
+                        </p>
+
+                        <div class="evento-divider"></div>
+
+                        <ul class="evento-features">
+
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg>
+                                Menú personalizado
+                            </li>
+
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg>
+                                Bebidas seleccionadas
+                            </li>
+
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg>
+                                Ambientación especial
+                            </li>
+
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg>
+                                Coordinación personalizada
+                            </li>
+
+                        </ul>
+
+                        <button
+                            type="button"
+                            class="evento-link evento-select-btn"
+                            data-evento="celebracion-intima">
+
+                            Elegir propuesta
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-right"><path d="M18 8L22 12L18 16"/><path d="M2 12H22"/></svg>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =================================================
+                     CARD 2
+                ================================================== -->
+
+                <article class="evento-card evento-card-featured">
+
+                    <div class="evento-card-image">
+
+                        <img
+                            src="img/1.webp"
+                            alt="Celebración especial en Cava de Volonté">
+
+                        <span class="evento-card-number">
+                            02
+                        </span>
+
+                    </div>
+
+                    <div class="evento-card-body">
+
+                        <span class="evento-capacidad">
+                            HASTA 60 PERSONAS
+                        </span>
+
+                        <h3>
+                            Celebración especial
+                        </h3>
+
+                        <p class="evento-descripcion">
+                            Una experiencia gastronómica para
+                            compartir con familia y amigos
+                            en una ocasión única.
+                        </p>
+
+                        <div class="evento-divider"></div>
+
+                        <ul class="evento-features">
+
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg>
+                                Menú de celebración
+                            </li>
+
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg>
+                                Bebidas seleccionadas
+                            </li>
+
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg>
+                                Servicio de salón
+                            </li>
+
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg>
+                                Ambientación
+                            </li>
+
+                        </ul>
+
+                        <button
+                            type="button"
+                            class="evento-link evento-select-btn"
+                            data-evento="celebracion-especial">
+
+                            Elegir propuesta
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-right"><path d="M18 8L22 12L18 16"/><path d="M2 12H22"/></svg>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =================================================
+                     CARD 3
+                ================================================== -->
+
+                <article class="evento-card">
+
+                    <div class="evento-card-image">
+
+                        <img
+                            src="img/3.webp"
+                            alt="Evento exclusivo en Cava de Volonté">
+
+                        <span class="evento-card-number">
+                            03
+                        </span>
+
+                    </div>
+
+                    <div class="evento-card-body">
+
+                        <span class="evento-capacidad">
+                            HASTA 100 PERSONAS
+                        </span>
+
+                        <h3>
+                            Evento exclusivo
+                        </h3>
+
+                        <p class="evento-descripcion">
+                            Una experiencia integral para quienes
+                            buscan hacer de su celebración
+                            un momento extraordinario.
+                        </p>
+
+                        <div class="evento-divider"></div>
+
+                        <ul class="evento-features">
+
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg>
+                                Espacio completo
+                            </li>
+
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg>
+                                Gastronomía de autor
+                            </li>
+
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg>
+                                Ambientación personalizada
+                            </li>
+
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg>
+                                Coordinación integral
+                            </li>
+
+                        </ul>
+
+                        <button
+                            type="button"
+                            class="evento-link evento-select-btn"
+                            data-evento="evento-exclusivo">
+
+                            Elegir propuesta
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-right"><path d="M18 8L22 12L18 16"/><path d="M2 12H22"/></svg>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- =================================================
+                 CONTACTO PRIVADOS
+            ================================================== -->
+
+            <div class="eventos-contact">
+
+                <div class="eventos-contact-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg>
+                </div>
+
+                <div class="eventos-contact-text">
+
+                    <span>
+                        EVENTOS A MEDIDA
+                    </span>
+
+                    <h4>
+                        Contanos qué estás imaginando.
+                    </h4>
+
+                </div>
+
+                <a
+                    href="https://wa.me/5493518910280"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="eventos-contact-btn">
+
+                    Consultar
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-right"><path d="M18 8L22 12L18 16"/><path d="M2 12H22"/></svg>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CSS — PROPUESTAS DE EVENTOS
+===================================================== -->
+
+<style>
+
+/* =====================================================
+   SECCIÓN
+===================================================== */
+
+.eventos-propuestas {
+    position: relative;
+    padding: 105px 0 115px;
+    background:
+        linear-gradient(
+            180deg,
+            #f8f6f1 0%,
+            #f5f1ea 100%
+        );
+    overflow: hidden;
+}
+
+.eventos-propuestas::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 1px;
+    height: 80px;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(106, 27, 43, .25)
+    );
+}
+
+
+/* =====================================================
+   ENCABEZADO
+===================================================== */
+
+.eventos-heading {
+    max-width: 760px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.eventos-eyebrow {
+    display: block;
+    margin-bottom: 15px;
+    color: #6A1B2B;
+    font-family: "Raleway", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.eventos-heading h2 {
+    margin: 0;
+    color: #282322;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(46px, 6vw, 70px);
+    font-weight: 500;
+    line-height: .95;
+}
+
+.eventos-heading h2 em {
+    color: #6A1B2B;
+    font-style: italic;
+    font-weight: 400;
+}
+
+.eventos-heading p {
+    max-width: 550px;
+    margin: 22px auto 0;
+    color: #77716e;
+    font-family: "Raleway", sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   SELECTOR
+===================================================== */
+
+.eventos-switch {
+    width: min(620px, 100%);
+    margin: 0 auto 70px;
+    padding: 5px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid rgba(106, 27, 43, .14);
+    border-radius: 4px;
+    background: rgba(255,255,255,.55);
+    box-shadow: 0 15px 40px rgba(50,35,30,.05);
+}
+
+.event-switch-btn {
+    min-height: 70px;
+    padding: 10px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    border: 0;
+    border-radius: 2px;
+    background: transparent;
+    color: #665f5c;
+    font-family: "Raleway", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition:
+        background .35s ease,
+        color .35s ease,
+        box-shadow .35s ease;
+}
+
+.event-switch-btn > span:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.event-switch-btn small {
+    color: #99908b;
+    font-size: 9px;
+    font-weight: 400;
+    letter-spacing: .2px;
+}
+
+.switch-number {
+    color: #6A1B2B;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.event-switch-btn:hover {
+    color: #6A1B2B;
+}
+
+.event-switch-btn.active {
+    background: #6A1B2B;
+    color: #ffffff;
+    box-shadow: 0 8px 25px rgba(106,27,43,.16);
+}
+
+.event-switch-btn.active small,
+.event-switch-btn.active .switch-number {
+    color: #C9A66B;
+}
+
+
+/* =====================================================
+   CONTENIDO
+===================================================== */
+
+.eventos-content {
+    display: none;
+    animation: eventosFade .5s ease;
+}
+
+.eventos-content.active {
+    display: block;
+}
+
+@keyframes eventosFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =====================================================
+   INTRO DE CADA CATEGORÍA
+===================================================== */
+
+.eventos-section-intro {
+    margin-bottom: 32px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.eventos-section-intro > div {
+    flex: 1;
+}
+
+.eventos-section-intro span {
+    display: block;
+    margin-bottom: 8px;
+    color: #6A1B2B;
+    font-family: "Raleway", sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.eventos-section-intro h3 {
+    margin: 0;
+    color: #302a28;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 500;
+    line-height: 1;
+}
+
+.eventos-section-intro p {
+    width: min(330px, 100%);
+    margin: 0;
+    color: #817a76;
+    font-family: "Raleway", sans-serif;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   GRID
+===================================================== */
+
+.eventos-grid {
+    display: grid;
+    gap: 22px;
+}
+
+.eventos-grid-cava {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.eventos-grid-privados {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.evento-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid rgba(60,45,40,.12);
+    background: #ffffff;
+    box-shadow: 0 8px 30px rgba(50,35,30,.045);
+    transition:
+        transform .4s cubic-bezier(.2,.8,.2,1),
+        box-shadow .4s ease;
+}
+
+.evento-card:hover {
+    transform: translateY(-7px);
+    box-shadow:
+        0 25px 55px rgba(50,35,30,.12);
+}
+
+.evento-card-featured {
+    border-color: rgba(106,27,43,.25);
+}
+
+
+/* =====================================================
+   IMAGEN
+===================================================== */
+
+.evento-card-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1.15 / 1;
+    overflow: hidden;
+    background: #221c1b;
+}
+
+.evento-card-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            to top,
+            rgba(0,0,0,.42),
+            transparent 50%
+        );
+    pointer-events: none;
+}
+
+.evento-card-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform .7s cubic-bezier(.2,.8,.2,1);
+}
+
+.evento-card:hover .evento-card-image img {
+    transform: scale(1.055);
+}
+
+
+/* =====================================================
+   NÚMERO
+===================================================== */
+
+.evento-card-number {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 2;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255,255,255,.4);
+    border-radius: 50%;
+    background: rgba(0,0,0,.22);
+    color: #ffffff;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   BODY
+===================================================== */
+
+.evento-card-body {
+    flex: 1;
+    padding: 24px 23px 23px;
+    display: flex;
+    flex-direction: column;
+}
+
+.evento-capacidad {
+    display: block;
+    margin-bottom: 8px;
+    color: #63776a;
+    font-family: "Raleway", sans-serif;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.evento-card h3 {
+    margin: 0 0 9px;
+    color: #6A1B2B;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.evento-descripcion {
+    margin: 0;
+    color: #77716e;
+    font-family: "Raleway", sans-serif;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   DIVISOR
+===================================================== */
+
+.evento-divider {
+    width: 100%;
+    height: 1px;
+    margin: 18px 0 14px;
+    background: rgba(80,70,65,.11);
+}
+
+
+/* =====================================================
+   META
+===================================================== */
+
+.evento-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-bottom: 21px;
+}
+
+.evento-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #8b827d;
+    font-family: "Raleway", sans-serif;
+    font-size: 9px;
+}
+
+.evento-meta i {
+    color: #C9A66B;
+    font-size: 11px;
+}
+
+
+/* =====================================================
+   FEATURES
+===================================================== */
+
+.evento-features {
+    margin: 0 0 20px;
+    padding: 0;
+    list-style: none;
+}
+
+.evento-features li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 7px;
+    color: #69625e;
+    font-family: "Raleway", sans-serif;
+    font-size: 10px;
+}
+
+.evento-features li:last-child {
+    margin-bottom: 0;
+}
+
+.evento-features i {
+    color: #C9A66B;
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   BOTÓN
+===================================================== */
+
+.evento-link {
+    width: fit-content;
+    margin-top: auto;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    border: 0;
+    background: transparent;
+    color: #6A1B2B;
+    font-family: "Raleway", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .3px;
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+        color .25s ease,
+        gap .25s ease;
+}
+
+.evento-link span {
+    font-size: 18px;
+    line-height: 1;
+}
+
+.evento-link:hover {
+    color: #9a2941;
+    gap: 17px;
+}
+
+
+/* =====================================================
+   CONTACTO
+===================================================== */
+
+.eventos-contact {
+    margin-top: 35px;
+    padding: 24px 27px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border: 1px solid rgba(106,27,43,.14);
+    background: rgba(255,255,255,.55);
+}
+
+.eventos-contact-icon {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(201,166,107,.5);
+    border-radius: 50%;
+    color: #C9A66B;
+    font-size: 18px;
+}
+
+.eventos-contact-text {
+    flex: 1;
+}
+
+.eventos-contact-text span {
+    display: block;
+    margin-bottom: 3px;
+    color: #6A1B2B;
+    font-family: "Raleway", sans-serif;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.eventos-contact-text h4 {
+    margin: 0;
+    color: #332c29;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.eventos-contact-btn {
+    min-height: 42px;
+    padding: 0 19px;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    border: 1px solid #6A1B2B;
+    color: #6A1B2B;
+    font-family: "Raleway", sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    text-decoration: none;
+    transition:
+        background .3s ease,
+        color .3s ease;
+}
+
+.eventos-contact-btn:hover {
+    background: #6A1B2B;
+    color: #ffffff;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1199px) {
+
+    .eventos-grid-cava {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .eventos-grid-privados {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =====================================================
+   TABLET PEQUEÑA
+===================================================== */
+
+@media (max-width: 991px) {
+
+    .eventos-propuestas {
+        padding-top: 85px;
+    }
+
+    .eventos-grid-privados {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .eventos-section-intro {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 767px) {
+
+    .eventos-propuestas {
+        padding: 75px 0 80px;
+    }
+
+    .eventos-heading {
+        margin-bottom: 40px;
+    }
+
+    .eventos-heading h2 {
+        font-size: 48px;
+    }
+
+    .eventos-heading p {
+        font-size: 12px;
+    }
+
+
+    /* SELECTOR */
+
+    .eventos-switch {
+        margin-bottom: 50px;
+        grid-template-columns: 1fr;
+    }
+
+    .event-switch-btn {
+        min-height: 60px;
+        justify-content: flex-start;
+        padding: 10px 18px;
+    }
+
+
+    /* GRID */
+
+    .eventos-grid-cava,
+    .eventos-grid-privados {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+
+    /* CARDS */
+
+    .evento-card-image {
+        aspect-ratio: 1.5 / 1;
+    }
+
+    .evento-card-body {
+        padding: 22px 20px;
+    }
+
+    .evento-card h3 {
+        font-size: 29px;
+    }
+
+
+    /* CONTACT */
+
+    .eventos-contact {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        padding: 22px;
+    }
+
+    .eventos-contact-text {
+        min-width: calc(100% - 65px);
+    }
+
+    .eventos-contact-btn {
+        width: 100%;
+        justify-content: center;
+        margin-top: 5px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE PEQUEÑO
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .eventos-heading h2 {
+        font-size: 43px;
+    }
+
+    .eventos-section-intro h3 {
+        font-size: 34px;
+    }
+
+    .evento-card-image {
+        aspect-ratio: 1.35 / 1;
+    }
+
+}
+
+</style>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const buttons = document.querySelectorAll(".event-switch-btn");
+    const contents = document.querySelectorAll(".eventos-content");
+
+
+    /* =====================================================
+       CAMBIO ENTRE CATEGORÍAS
+    ===================================================== */
+
+    buttons.forEach(button => {
+
+        button.addEventListener("click", function () {
+
+            const selectedType = this.dataset.eventType;
+
+
+            buttons.forEach(btn => {
+
+                btn.classList.remove("active");
+                btn.setAttribute("aria-selected", "false");
+
+            });
+
+
+            this.classList.add("active");
+            this.setAttribute("aria-selected", "true");
+
+
+            contents.forEach(content => {
+
+                content.classList.remove("active");
+
+                if (
+                    content.dataset.eventContent === selectedType
+                ) {
+
+                    content.classList.add("active");
+
+                }
+
+            });
+
+        });
+
+    });
+
+
+    /* =====================================================
+       BOTONES DE PROPUESTAS
+       
+       Por ahora solamente guardamos la propuesta elegida.
+       Después podemos hacer que:
+       - lleve al formulario
+       - complete automáticamente el formulario
+       - abra WhatsApp
+       - abra un modal
+       ===================================================== */
+
+    const proposalButtons =
+        document.querySelectorAll(".evento-select-btn");
+
+
+    proposalButtons.forEach(button => {
+
+        button.addEventListener("click", function () {
+
+            const selectedEvent =
+                this.dataset.evento;
+
+            console.log(
+                "Propuesta seleccionada:",
+                selectedEvent
+            );
+
+        });
+
+    });
+
+});
+
+</script>
+
+<!-- =====================================================
+     ESTILOS FINALES — TEMA OSCURO
+===================================================== -->
+
+<style>
+    :root {
+        --event-bg: #0c0c0f;
+        --event-surface: #151518;
+        --event-surface-raised: #1b1b1f;
+        --event-text: #f6f2ea;
+        --event-muted: #bbb3aa;
+        --event-gold: #c9a66b;
+        --event-wine: #8c3044;
+        --event-border: rgba(201, 166, 107, .20);
+    }
+
+    .eventos-page {
+        background: var(--event-bg);
+        color: var(--event-text);
+    }
+
+    .eventos-hero {
+        position: relative;
+        min-height: 540px;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        text-align: center;
+        background:
+            linear-gradient(180deg, rgba(12, 12, 15, .32), rgba(12, 12, 15, .9)),
+            url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1800&q=85") center / cover no-repeat;
+    }
+
+    .eventos-hero::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to bottom, transparent 55%, var(--event-bg));
+        pointer-events: none;
+    }
+
+    .eventos-hero-content {
+        position: relative;
+        z-index: 1;
+        width: min(900px, 90%);
+        padding: 88px 20px 62px;
+    }
+
+    .eventos-hero-subtitle,
+    .eventos-heading .quotation-hero-subtitle {
+        display: block;
+        margin-bottom: 16px;
+        color: var(--event-gold);
+        font: 700 11px/1.3 "Raleway", sans-serif;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+    }
+
+    .eventos-hero-title,
+    .eventos-heading .quotation-hero-title {
+        margin: 0;
+        color: var(--event-text);
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(52px, 7vw, 86px);
+        font-weight: 500;
+        line-height: .93;
+    }
+
+    .eventos-hero-title em,
+    .eventos-heading .quotation-hero-title em { color: var(--event-gold); }
+
+    .eventos-hero-description,
+    .eventos-heading .quotation-hero-description {
+        max-width: 610px;
+        margin: 24px auto 0;
+        color: #e0d9d0;
+        font: 400 14px/1.8 "Raleway", sans-serif;
+    }
+
+    .eventos-paths {
+        width: min(760px, 100%);
+        margin: 30px auto 0;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .event-path-card {
+        position: relative;
+        min-height: 124px;
+        padding: 23px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        overflow: hidden;
+        border: 1px solid rgba(201, 166, 107, .58);
+        color: var(--event-text);
+        background: linear-gradient(100deg, rgba(12, 12, 15, .94), rgba(12, 12, 15, .52)), url("img/bg1.webp") center / cover;
+        font-family: "Raleway", sans-serif;
+        text-align: left;
+        cursor: pointer;
+        transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+    }
+
+    .event-path-card:nth-child(2) {
+        background: linear-gradient(100deg, rgba(49, 17, 25, .92), rgba(12, 12, 15, .5)), url("img/bg4.webp") center / cover;
+    }
+
+    .event-path-card:hover {
+        transform: translateY(-4px);
+        border-color: #fff;
+        box-shadow: 0 16px 38px rgba(0, 0, 0, .35);
+    }
+
+    .event-path-icon {
+        width: 38px;
+        height: 38px;
+        flex: 0 0 38px;
+        display: grid;
+        place-items: center;
+        border: 1px solid var(--event-gold);
+        border-radius: 50%;
+        color: var(--event-gold);
+        font-size: 16px;
+    }
+
+    .event-path-copy { display: grid; gap: 7px; }
+    .event-path-copy strong { font-size: 13px; line-height: 1.3; }
+    .event-path-copy small { color: #e2d9d0; font-size: 10px; line-height: 1.45; }
+    .event-path-card > .bi-arrow-right { margin-left: auto; color: var(--event-gold); font-size: 18px; }
+
+    .eventos-hero-cta,
+    .eventos-contact-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 46px;
+        margin-top: 28px;
+        padding: 0 21px;
+        border: 1px solid var(--event-gold);
+        background: rgba(12, 12, 15, .28);
+        color: var(--event-text);
+        font: 700 10px/1 "Raleway", sans-serif;
+        letter-spacing: 1px;
+        text-decoration: none;
+        text-transform: uppercase;
+        transition: background .25s ease, color .25s ease, transform .25s ease;
+    }
+
+    .eventos-hero-cta:hover,
+    .eventos-contact-btn:hover { background: var(--event-gold); color: #171316; transform: translateY(-2px); }
+
+    .eventos-propuestas {
+        padding: 85px 0 110px;
+        background: radial-gradient(circle at 50% 0, #202027 0, var(--event-bg) 48%);
+    }
+
+    .eventos-propuestas::before { background: linear-gradient(to bottom, transparent, var(--event-gold)); }
+    .eventos-heading { margin-bottom: 52px; }
+    .eventos-heading p { color: var(--event-muted); }
+
+    .eventos-switch {
+        margin-bottom: 62px;
+        padding: 5px;
+        border-color: var(--event-border);
+        border-radius: 2px;
+        background: rgba(255, 255, 255, .035);
+        box-shadow: 0 16px 38px rgba(0, 0, 0, .22);
+    }
+
+    .event-switch-btn { color: var(--event-muted); border-radius: 1px; }
+    .event-switch-btn small { color: #958d85; }
+    .switch-number { color: var(--event-gold); }
+    .event-switch-btn:hover { color: var(--event-gold); }
+    .event-switch-btn.active { background: var(--event-wine); color: #fff; box-shadow: 0 9px 25px rgba(0, 0, 0, .3); }
+
+    .eventos-section-intro span { color: var(--event-gold); }
+    .eventos-section-intro h3 { color: var(--event-text); }
+    .eventos-section-intro p { color: var(--event-muted); }
+
+    .evento-card {
+        border-color: var(--event-border);
+        border-radius: 3px;
+        background: var(--event-surface);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, .2);
+    }
+
+    .evento-card:hover { border-color: rgba(201, 166, 107, .5); box-shadow: 0 24px 50px rgba(0, 0, 0, .35); }
+    .evento-card-featured { border-color: rgba(201, 166, 107, .45); }
+    .evento-card-image::after { background: linear-gradient(to top, rgba(0, 0, 0, .62), transparent 58%); }
+    .evento-card-number { border-color: rgba(201, 166, 107, .7); background: rgba(12, 12, 15, .6); color: var(--event-gold); }
+    .evento-capacidad { color: var(--event-gold); }
+    .evento-card h3 { color: var(--event-text); }
+    .evento-descripcion, .evento-meta span, .evento-features li { color: var(--event-muted); }
+    .evento-divider { background: var(--event-border); }
+    .evento-meta i, .evento-features i { color: var(--event-gold); }
+
+    .evento-link {
+        width: 100%;
+        justify-content: space-between;
+        min-height: 42px;
+        padding: 0 14px;
+        border: 1px solid var(--event-border);
+        color: var(--event-gold);
+        letter-spacing: .7px;
+    }
+
+    .evento-link svg { stroke: currentColor; transition: stroke .2s ease; }
+    .evento-link:hover { gap: 12px; border-color: var(--event-gold); background: var(--event-gold); color: #171316; }
+    .evento-link:focus-visible, .event-switch-btn:focus-visible, .eventos-hero-cta:focus-visible, .eventos-contact-btn:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+    .eventos-contact { border-color: var(--event-border); background: var(--event-surface-raised); box-shadow: 0 12px 30px rgba(0, 0, 0, .18); }
+    .eventos-contact-icon { border-color: var(--event-gold); color: var(--event-gold); }
+    .eventos-contact-text span { color: var(--event-gold); }
+    .eventos-contact-text h4 { color: var(--event-text); }
+    .eventos-contact-btn { margin-top: 0; color: var(--event-gold); }
+
+    @media (max-width: 767px) {
+        .eventos-hero { min-height: 440px; }
+        .eventos-hero-content { padding: 96px 8px 60px; }
+        .eventos-hero-description { font-size: 12px; }
+        .eventos-paths { grid-template-columns: 1fr; margin-top: 24px; }
+        .event-path-card { min-height: 108px; padding: 18px; }
+        .eventos-propuestas { padding-top: 70px; }
+    }
+</style>
+
+
+
+
+
+
+<!-- =====================================================
+     CSS
+===================================================== -->
+
+<style>
+
+/* =====================================================
+   PROPUESTAS DE EVENTOS
+===================================================== */
+
+.eventos-propuestas {
+    padding: 0 0 100px;
+    background: #f8f6f1;
+}
+
+
+/* =====================================================
+   SELECTOR DOBLE
+===================================================== */
+
+.eventos-switch {
+    width: min(485px, 90%);
+    margin: 0 auto 42px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 2px;
+
+    border: 1px solid rgba(106, 27, 43, .20);
+    border-radius: 14px;
+
+    background: rgba(255,255,255,.45);
+}
+
+.event-switch-btn {
+    flex: 1;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: #4a4543;
+
+    padding: 11px 22px;
+
+    border-radius: 11px;
+
+    font-family: "Raleway", sans-serif;
+    font-size: .82rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background .35s ease,
+        color .35s ease,
+        box-shadow .35s ease;
+}
+
+.event-switch-btn:hover {
+    color: #6A1B2B;
+}
+
+.event-switch-btn.active {
+    background: #6A1B2B;
+    color: #fff;
+
+    box-shadow: 0 5px 18px rgba(106,27,43,.15);
+}
+
+
+/* =====================================================
+   CONTENIDO
+===================================================== */
+
+.eventos-content {
+    display: none;
+
+    animation: eventosFade .45s ease;
+}
+
+.eventos-content.active {
+    display: block;
+}
+
+@keyframes eventosFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =====================================================
+   GRID
+===================================================== */
+
+.eventos-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.evento-card {
+
+    background: #fff;
+
+    border: 1px solid rgba(80,70,65,.14);
+
+    overflow: hidden;
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+
+}
+
+.evento-card:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 18px 40px rgba(0,0,0,.08);
+
+}
+
+
+/* =====================================================
+   IMAGEN
+===================================================== */
+
+.evento-card-image {
+
+    width: 100%;
+
+    aspect-ratio: 1.75 / 1;
+
+    overflow: hidden;
+
+    background: #181515;
+
+}
+
+.evento-card-image img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform .6s ease;
+
+}
+
+.evento-card:hover .evento-card-image img {
+
+    transform: scale(1.035);
+
+}
+
+
+/* =====================================================
+   BODY
+===================================================== */
+
+.evento-card-body {
+
+    padding: 18px 18px 17px;
+
+}
+
+
+/* =====================================================
+   CAPACIDAD
+===================================================== */
+
+.evento-capacidad {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #63776a;
+
+    font-family: "Raleway", sans-serif;
+
+    font-size: .66rem;
+
+    font-weight: 700;
+
+    letter-spacing: .08em;
+
+}
+
+
+/* =====================================================
+   TITULO
+===================================================== */
+
+.evento-card h3 {
+
+    margin: 0 0 5px;
+
+    color: #6A1B2B;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 1.65rem;
+
+    font-weight: 600;
+
+    line-height: 1.05;
+
+}
+
+
+/* =====================================================
+   DESCRIPCION
+===================================================== */
+
+.evento-descripcion {
+
+    margin: 0;
+
+    color: #77716e;
+
+    font-family: "Raleway", sans-serif;
+
+    font-size: .78rem;
+
+    line-height: 1.55;
+
+}
+
+
+/* =====================================================
+   DIVISOR
+===================================================== */
+
+.evento-divider {
+
+    width: 100%;
+
+    height: 1px;
+
+    margin: 14px 0 10px;
+
+    background: rgba(80,70,65,.13);
+
+}
+
+
+/* =====================================================
+   LISTA
+===================================================== */
+
+.evento-card ul {
+
+    margin: 0 0 17px;
+
+    padding-left: 18px;
+
+    color: #5d5957;
+
+    font-family: "Raleway", sans-serif;
+
+    font-size: .76rem;
+
+    line-height: 1.65;
+
+}
+
+.evento-card li::marker {
+
+    color: #6A1B2B;
+
+}
+
+
+/* =====================================================
+   LINK
+===================================================== */
+
+.evento-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    color: #6A1B2B;
+
+    font-family: "Raleway", sans-serif;
+
+    font-size: .75rem;
+
+    font-weight: 600;
+
+    text-decoration: underline;
+
+    text-underline-offset: 4px;
+
+    transition: gap .25s ease;
+
+}
+
+.evento-link span {
+
+    font-size: 1.15rem;
+
+    line-height: 1;
+
+    text-decoration: none;
+
+}
+
+.evento-link:hover {
+
+    color: #8a2439;
+
+    gap: 18px;
+
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 991px) {
+
+    .eventos-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 767px) {
+
+    .eventos-propuestas {
+
+        padding-bottom: 70px;
+
+    }
+
+    .eventos-switch {
+
+        margin-bottom: 28px;
+
+    }
+
+    .event-switch-btn {
+
+        padding: 10px 12px;
+
+        font-size: .72rem;
+
+    }
+
+    .eventos-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 16px;
+
+    }
+
+    .evento-card {
+
+        width: 100%;
+
+    }
+
+    .evento-card-body {
+
+        padding: 17px;
+
+    }
+
+    .evento-card h3 {
+
+        font-size: 1.55rem;
+
+    }
+
+}
+
+</style>
+
+<!-- La última hoja de estilo consolida el tema por encima de estilos heredados. -->
+<style>
+    .eventos-propuestas { padding: 85px 0 110px; background: radial-gradient(circle at 50% 0, #202027 0, var(--event-bg) 48%); }
+    .eventos-propuestas::before { background: linear-gradient(to bottom, transparent, var(--event-gold)); }
+    .eventos-heading { margin-bottom: 52px; }
+    .eventos-heading p { color: var(--event-muted); }
+    .eventos-switch { position: relative; margin: 34px auto 62px; padding: 5px; border-color: var(--event-border); border-radius: 2px; background: rgba(255,255,255,.035); box-shadow: 0 16px 38px rgba(0,0,0,.22); }
+    .eventos-switch::before { content: "¿Querés ver la otra opción?"; position: absolute; left: 0; bottom: calc(100% + 11px); color: var(--event-muted); font: 600 10px/1 "Raleway", sans-serif; letter-spacing: 1.1px; text-transform: uppercase; }
+    .event-switch-btn { color: var(--event-muted); border-radius: 1px; }
+    .event-switch-btn small { color: #958d85; }
+    .switch-number, .eventos-section-intro span, .evento-capacidad { color: var(--event-gold); }
+    .event-switch-btn:hover { color: var(--event-gold); }
+    .event-switch-btn.active { background: var(--event-wine); color: #fff; box-shadow: 0 9px 25px rgba(0,0,0,.3); }
+    .eventos-section-intro h3, .evento-card h3, .eventos-contact-text h4 { color: var(--event-text); }
+    .eventos-section-intro p, .evento-descripcion, .evento-meta span, .evento-features li { color: var(--event-muted); }
+    .evento-card { border-color: var(--event-border); border-radius: 15px; background: var(--event-surface); box-shadow: 0 10px 30px rgba(0,0,0,.2); }
+    .evento-card:hover { border-color: rgba(201,166,107,.5); box-shadow: 0 24px 50px rgba(0,0,0,.35); }
+    .evento-card-featured { border-color: rgba(201,166,107,.45); }
+    .evento-card-image::after { background: linear-gradient(to top, rgba(0,0,0,.62), transparent 58%); }
+    .evento-card-number { border-color: rgba(201,166,107,.7); background: rgba(12,12,15,.6); color: var(--event-gold); }
+    .evento-divider { background: var(--event-border); }
+    .evento-meta i, .evento-features i { color: var(--event-gold); }
+    .evento-link { width: 100%; justify-content: space-between; min-height: 42px; padding: 0 14px; border: 1px solid var(--event-border); color: var(--event-gold); letter-spacing: .7px; text-decoration: none; }
+    .evento-link:hover { gap: 12px; border-color: var(--event-gold); background: var(--event-gold); color: #171316; }
+    .eventos-contact { border-color: var(--event-border); border-radius: 15px; background: var(--event-surface-raised); box-shadow: 0 12px 30px rgba(0,0,0,.18); }
+    .eventos-contact-icon { border-color: var(--event-gold); color: var(--event-gold); }
+    .eventos-contact-text span { color: var(--event-gold); }
+    .event-path-card,
+    .eventos-hero-cta,
+    .evento-link,
+    .eventos-contact-btn { border-radius: 15px; }
+    .eventos-contact-btn { margin-top: 0; border-color: var(--event-gold); color: var(--event-gold); }
+    .eventos-contact-btn svg { stroke: currentColor; transition: stroke .2s ease; }
+    .eventos-page button:hover, .eventos-page a:hover { text-decoration: none; }
+    .evento-link:focus-visible, .event-switch-btn:focus-visible, .eventos-hero-cta:focus-visible, .eventos-contact-btn:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+    @media (max-width: 767px) { .eventos-propuestas { padding-top: 70px; } }
+</style>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const buttons = document.querySelectorAll(".event-switch-btn");
+    const contents = document.querySelectorAll(".eventos-content");
+
+    buttons.forEach(button => {
+
+        button.addEventListener("click", function () {
+
+            const selectedType = this.dataset.eventType;
+
+            /* Cambiar botón activo */
+
+            buttons.forEach(btn => {
+                btn.classList.remove("active");
+            });
+
+            this.classList.add("active");
+
+
+            /* Cambiar contenido */
+
+            contents.forEach(content => {
+
+                content.classList.remove("active");
+
+                if (
+                    content.dataset.eventContent === selectedType
+                ) {
+                    content.classList.add("active");
+                }
+
+            });
+
+        });
+
+    });
+
+});
+
+</script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const pathCards = document.querySelectorAll(".event-path-card");
+        const proposals = document.getElementById("propuestas");
+        const contents = document.querySelectorAll(".eventos-content");
+
+        pathCards.forEach(function (card) {
+            card.addEventListener("click", function () {
+                const type = this.dataset.eventPath;
+
+                contents.forEach(function (content) {
+                    content.classList.toggle(
+                        "active",
+                        content.dataset.eventContent === type
+                    );
+                });
+
+                if (proposals) proposals.scrollIntoView({ behavior: "smooth", block: "start" });
+            });
+        });
+    });
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<div class="container-fluid footer text-white mt-5 pt-5 px-0 position-relative overlay-top">
+
+    <div class="row mx-0 pt-5 px-sm-3 px-lg-5 mt-4">
+
+
+        <!-- CONTACTO -->
+
+        <div class="col-lg-3 col-md-6 mb-5">
+
+            <h4 class="text-white text-uppercase mb-4">
+                Contacto
+            </h4>
+
+
+            <p>
+
+                <i
+                    class="bi bi-geo-alt"
+                    style="color:#C9A66B;">
+                </i>
+
+                Calle Gral. Bustos &amp; Calle Lavalleja,
+                Córdoba
+
+            </p>
+
+
+            <p>
+
+                <i
+                    class="bi bi-telephone"
+                    style="color:#C9A66B;">
+                </i>
+
+                351 891 0280
+
+            </p>
+
+
+            <p class="m-0">
+
+                <i
+                    class="bi bi-clock"
+                    style="color:#C9A66B;">
+                </i>
+
+                Lunes a domingo · 8:00 AM - 00:00
+
+            </p>
+
+        </div>
+
+
+        <!-- REDES -->
+
+        <div class="col-lg-3 col-md-6 mb-5">
+
+            <h4
+                class="text-white text-uppercase mb-4"
+                style="letter-spacing:3px;">
+
+                Seguinos
+
+            </h4>
+
+
+            <p>
+
+                Seguinos y descubrí la experiencia
+                Cava de Volonté.
+
+            </p>
+
+
+            <div class="social-icons">
+
+
+                <!-- INSTAGRAM -->
+
+                <a
+                    class="social-btn"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram">
+
+                    <i class="bi bi-instagram"></i>
+                    <span class="social-label">Instagram</span>
+
+                </a>
+
+
+                <!-- WHATSAPP -->
+
+                <a
+                    class="social-btn"
+                    href="https://wa.me/5493518910280"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="WhatsApp">
+
+                    <i class="bi bi-whatsapp"></i>
+                    <span class="social-label">WhatsApp</span>
+
+                </a>
+
+
+                <!-- FACEBOOK -->
+
+                <a
+                    class="social-btn"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
+
+                    <i class="bi bi-facebook"></i>
+                    <span class="social-label">Facebook</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- HORARIOS -->
+
+        <div class="col-lg-3 col-md-6 mb-5">
+
+            <h4 class="text-white text-uppercase mb-4">
+                Horarios
+            </h4>
+
+
+            <h6 class="text-white text-uppercase">
+                Lunes a domingo
+            </h6>
+
+
+            <p class="mb-0">
+                8:00 AM - 00:00
+            </p>
+
+        </div>
+
+
+        <!-- MAPA -->
+
+        <div class="col-lg-3 col-md-6 mb-5">
+
+            <h4 class="text-white text-uppercase mb-4">
+                Encontranos
+            </h4>
+
+
+            <div class="footer-map">
+
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3405.4469203169983!2d-64.1867658!3d-31.4018105!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9432bd52939b4743%3A0x34a3f41d161549c5!2sCava%20De%20Volonte!5e0!3m2!1ses!2sar!4v1788247985426!5m2!1ses!2sar"
+                    width="100%"
+                    height="180"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- COPYRIGHT -->
+
+    <div
+        class="container-fluid text-center text-white border-top mt-4 py-4 px-sm-3 px-md-5"
+        style="border-color:rgba(255,255,255,.1)!important;">
+
+        <p class="mb-0 text-white">
+
+            © 2026 Cava de Volonte.
+            Todos los derechos reservados.
+
+        </p>
+
+
+        <p class="mt-3 mb-0 text-white">
+
+            By
+
+            <a
+                class="fw-bold"
+                href="https://guillemartinez.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                ANDES SOLUTIONS
+
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     BACK TO TOP
+========================================================= -->
+
+<a
+    href="#"
+    class="btn btn-lg btn-primary btn-lg-square back-to-top">
+
+    <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="40"
+        height="40"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="#C9A66B"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round">
+
+        <path d="m18 15-6-6-6 6"/>
+
+    </svg>
+
+</a>
+
+
+<!-- =========================================================
+     SCRIPTS
+========================================================= -->
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="lib/easing/easing.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/main.js"></script>
+
+<script src="js/cotizacion.js"></script>
+
+
+</body>
+
+</html>
